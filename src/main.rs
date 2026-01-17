@@ -113,10 +113,49 @@ impl MyApp {
         });
     }
 
+    /** Shows active timed buffs on the screen. */
+    fn show_active_timed_buffs(&self, ui: &mut egui::Ui) {
+        ui.group(|ui| {
+            ui.heading("Active timed buffs");
+
+            if self.save.player.buffs.is_empty() {
+                ui.label(
+                    egui::RichText::new("(no active timed buffs)")
+                        .italics()
+                        .weak(),
+                );
+                return;
+            }
+
+            for buff in &self.save.player.timed_buffs {
+                if buff.stacks <= 0 {
+                    continue;
+                }
+
+                ui.horizontal(|ui| {
+                    ui.label("-");
+                    ui.label(
+                        egui::RichText::new(self.buff_translations.get_name(&buff.name)).strong(),
+                    );
+
+                    if buff.stacks > 1 {
+                        ui.add_space(8.0);
+                        ui.label(format!("x{}", buff.stacks));
+                    }
+
+                    if buff.duration > 0. {
+                        ui.add_space(4.0);
+                        ui.label(format!("({:.2}s)", buff.duration));
+                    }
+                });
+            }
+        });
+    }
+
     /** Shows active buffs on the screen. */
     fn show_active_buffs(&self, ui: &mut egui::Ui) {
         ui.group(|ui| {
-            ui.heading("Active effects");
+            ui.heading("Active buffs");
 
             if self.save.player.buffs.is_empty() {
                 ui.label(egui::RichText::new("(no active buffs)").italics().weak());
@@ -163,7 +202,7 @@ impl MyApp {
                             .strong(),
                     );
 
-                    ui.label(&item.name);
+                    ui.label(egui::RichText::new(&item.name).strong());
                     if item.quantity != 1 {
                         ui.label(format!("x{}", item.quantity));
                     }
@@ -193,7 +232,7 @@ impl MyApp {
                             .strong(),
                     );
 
-                    ui.label(&item.name);
+                    ui.label(egui::RichText::new(&item.name).strong());
                     if item.quantity != 1 {
                         ui.label(format!("x{}", item.quantity));
                     }
@@ -229,7 +268,7 @@ impl MyApp {
                             .background_color(save::get_color(item))
                             .strong(),
                     );
-                    ui.label(&item.name);
+                    ui.label(egui::RichText::new(&item.name).strong());
 
                     if item.quantity > 1 {
                         ui.label(format!("x{}", item.quantity));
@@ -352,6 +391,7 @@ impl eframe::App for MyApp {
                         ui.add_space(16.0);
                         self.show_daytime_stats(ui);
                         self.show_player_stats(ui);
+                        self.show_active_timed_buffs(ui);
                         self.show_active_buffs(ui);
                     });
 
