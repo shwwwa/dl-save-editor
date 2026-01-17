@@ -1,0 +1,5314 @@
+{
+    "daytime": {
+        "daysElapsed": 2,
+        "timeOfDay": 0.7647720575332642
+    },
+    "player": {
+        "buffs": [
+            {
+                "name": "StunAttacks_skill",
+                "stacks": 1
+            },
+            {
+                "name": "Dodge_skill",
+                "stacks": 1
+            },
+            {
+                "name": "Stunning_skill",
+                "stacks": 1
+            },
+            {
+                "name": "BackpackUpgrade2_skill",
+                "stacks": 1
+            },
+            {
+                "name": "Slide_skill",
+                "stacks": 1
+            },
+            {
+                "name": "Health1_skill",
+                "stacks": 1
+            },
+            {
+                "name": "ShopDiscount1_skill",
+                "stacks": 1
+            },
+            {
+                "name": "JumpOverZombie_skill",
+                "stacks": 1
+            },
+            {
+                "name": "combatprof1_skill",
+                "stacks": 1
+            },
+            {
+                "name": "craftingexpertise_skill",
+                "stacks": 1
+            },
+            {
+                "name": "runningprof1_skill",
+                "stacks": 1
+            },
+            {
+                "name": "HealthRegen1_skill",
+                "stacks": 1
+            },
+            {
+                "name": "WeaponProficiency_skill",
+                "stacks": 1
+            },
+            {
+                "name": "FastBreak_skill",
+                "stacks": 1
+            },
+            {
+                "name": "Health2_skill",
+                "stacks": 1
+            },
+            {
+                "name": "BackpackUpgrade3_skill",
+                "stacks": 1
+            },
+            {
+                "name": "Lookback_skill",
+                "stacks": 1
+            },
+            {
+                "name": "Stomp_skill",
+                "stacks": 1
+            },
+            {
+                "name": "RepairLuck_skill",
+                "stacks": 1
+            },
+            {
+                "name": "FastBreak2_skill",
+                "stacks": 1
+            },
+            {
+                "name": "ShopDiscount2_skill",
+                "stacks": 1
+            },
+            {
+                "name": "DropKick_skill",
+                "stacks": 1
+            },
+            {
+                "name": "Multithrow_skill",
+                "stacks": 1
+            },
+            {
+                "name": "DropKick2_skill",
+                "stacks": 1
+            },
+            {
+                "name": "combatprof2_skill",
+                "stacks": 1
+            },
+            {
+                "name": "runningprof2_skill",
+                "stacks": 1
+            },
+            {
+                "name": "StatusCamouflage_skill",
+                "stacks": 1
+            },
+            {
+                "name": "Health3_skill",
+                "stacks": 1
+            },
+            {
+                "name": "WallRun_skill",
+                "stacks": 1
+            },
+            {
+                "name": "NimbleHands_skill",
+                "stacks": 1
+            },
+            {
+                "name": "HealthRegen2_skill",
+                "stacks": 1
+            },
+            {
+                "name": "SilentKill_skill",
+                "stacks": 1
+            },
+            {
+                "name": "StatusHook_skill",
+                "stacks": 1
+            },
+            {
+                "name": "ThrowableDamage_skill",
+                "stacks": 1
+            },
+            {
+                "name": "FastBreak3_skill",
+                "stacks": 1
+            },
+            {
+                "name": "ElementalCrit_skill",
+                "stacks": 1
+            },
+            {
+                "name": "JumpOverZombie2_skill",
+                "stacks": 1
+            },
+            {
+                "name": "ChargeAttack_skill",
+                "stacks": 1
+            },
+            {
+                "name": "CraftingMaster_skill",
+                "stacks": 1
+            },
+            {
+                "name": "StatusShield_skill",
+                "stacks": 1
+            },
+            {
+                "name": "SafeLanding_skill",
+                "stacks": 1
+            },
+            {
+                "name": "SpinAttack_skill",
+                "stacks": 1
+            },
+            {
+                "name": "LegBreaker_skill",
+                "stacks": 1
+            },
+            {
+                "name": "ShopDiscount3_skill",
+                "stacks": 1
+            },
+            {
+                "name": "StatusCamouflage2_skill",
+                "stacks": 1
+            },
+            {
+                "name": "Finisher_skill",
+                "stacks": 1
+            },
+            {
+                "name": "NageWaza_skill",
+                "stacks": 1
+            },
+            {
+                "name": "UltimateSurvivor_skill",
+                "stacks": 1
+            },
+            {
+                "name": "LegendSkill_UnarmedDamage_skill",
+                "stacks": 25
+            },
+            {
+                "name": "LegendSkill_HealthRegeneration_skill",
+                "stacks": 25
+            },
+            {
+                "name": "Tackle_skill",
+                "stacks": 1
+            },
+            {
+                "name": "SpinAttack2_skill",
+                "stacks": 1
+            },
+            {
+                "name": "LegendSkill_MaxStamina_skill",
+                "stacks": 25
+            },
+            {
+                "name": "Tackle2_skill",
+                "stacks": 1
+            },
+            {
+                "name": "AutoSkill_LegendLevel25_skill",
+                "stacks": 1
+            },
+            {
+                "name": "LegendSkill_MaxHealth_skill",
+                "stacks": 25
+            },
+            {
+                "name": "NageWaza2_skill",
+                "stacks": 1
+            },
+            {
+                "name": "GroundPound_skill",
+                "stacks": 1
+            },
+            {
+                "name": "DeathFromAbove_skill",
+                "stacks": 1
+            },
+            {
+                "name": "SafeLanding2_skill",
+                "stacks": 1
+            },
+            {
+                "name": "GroundPound2_skill",
+                "stacks": 1
+            },
+            {
+                "name": "UltimateRunner_skill",
+                "stacks": 1
+            },
+            {
+                "name": "WeaponThrow_skill",
+                "stacks": 1
+            },
+            {
+                "name": "AutoSkill_LegendLevel50_skill",
+                "stacks": 1
+            },
+            {
+                "name": "LegendSkill_HealingEfficiency_skill",
+                "stacks": 25
+            },
+            {
+                "name": "UltimateFighter_skill",
+                "stacks": 1
+            },
+            {
+                "name": "AutoSkill_LegendLevel75_skill",
+                "stacks": 1
+            },
+            {
+                "name": "AutoSkill_LegendLevel100_skill",
+                "stacks": 1
+            },
+            {
+                "name": "LegendSkill_FirearmsDamage_skill",
+                "stacks": 25
+            },
+            {
+                "name": "LegendSkill_BowDamage_skill",
+                "stacks": 25
+            },
+            {
+                "name": "CarParts1_skill",
+                "stacks": 1
+            },
+            {
+                "name": "CarNitro1_skill",
+                "stacks": 1
+            },
+            {
+                "name": "CarCage1_skill",
+                "stacks": 1
+            },
+            {
+                "name": "CarNitro2_skill",
+                "stacks": 1
+            },
+            {
+                "name": "CarCage2_skill",
+                "stacks": 1
+            },
+            {
+                "name": "CarParts2_skill",
+                "stacks": 1
+            },
+            {
+                "name": "CarParts3_skill",
+                "stacks": 1
+            },
+            {
+                "name": "CarSuspension_skill",
+                "stacks": 1
+            },
+            {
+                "name": "CarCage3_skill",
+                "stacks": 1
+            },
+            {
+                "name": "CarRammingBar1_skill",
+                "stacks": 1
+            },
+            {
+                "name": "CarRammingBar2_skill",
+                "stacks": 1
+            },
+            {
+                "name": "CarParts4_skill",
+                "stacks": 1
+            },
+            {
+                "name": "CarFlamethrower_skill",
+                "stacks": 1
+            },
+            {
+                "name": "CarParts5_skill",
+                "stacks": 1
+            },
+            {
+                "name": "CarElectricCage_skill",
+                "stacks": 1
+            },
+            {
+                "name": "CarRepair1_skill",
+                "stacks": 1
+            },
+            {
+                "name": "CarUVLights1_skill",
+                "stacks": 1
+            },
+            {
+                "name": "CarUVLights2_skill",
+                "stacks": 1
+            },
+            {
+                "name": "CarFuelTank1_skill",
+                "stacks": 1
+            },
+            {
+                "name": "AutoSkill_LegendLevel175_skill",
+                "stacks": 1
+            },
+            {
+                "name": "AutoSkill_LegendLevel200_skill",
+                "stacks": 1
+            },
+            {
+                "name": "AutoSkill_LegendLevel225_skill",
+                "stacks": 1
+            },
+            {
+                "name": "AutoSkill_LegendLevel250_skill",
+                "stacks": 1
+            },
+            {
+                "name": "LegendSkill_OneHandedDamage_skill",
+                "stacks": 25
+            },
+            {
+                "name": "LegendSkill_TwoHandedDamage_skill",
+                "stacks": 25
+            },
+            {
+                "name": "LegendSkill_ThrowingDamage_skill",
+                "stacks": 25
+            }
+        ],
+        "fury": 1.0,
+        "health": 100.72427368164063,
+        "inventory": {
+            "ammo": {
+                "items": [
+                    {
+                        "id": 43,
+                        "value": 36
+                    },
+                    {
+                        "id": 44,
+                        "value": 120
+                    },
+                    {
+                        "id": 45,
+                        "value": 32
+                    },
+                    {
+                        "id": 1348,
+                        "value": 270
+                    },
+                    {
+                        "id": 2085,
+                        "value": 60
+                    },
+                    {
+                        "id": 2086,
+                        "value": 10
+                    },
+                    {
+                        "id": 2927,
+                        "value": 45
+                    }
+                ]
+            },
+            "cash": 255139,
+            "equipmentSlots": [
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 246
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 1013,
+                    "name": "Potion_GhulPotion",
+                    "quantity": 3,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 42
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 3132,
+                    "name": "Event_GREBoost",
+                    "quantity": 92,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 959
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 2944,
+                    "name": "Liveops_Christmas_Candy_8",
+                    "quantity": 41,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 534
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 3023,
+                    "name": "Event_HalloweenPotion7",
+                    "quantity": 96,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                }
+            ],
+            "items1": [
+                {
+                    "ammoId": 1335,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 0
+                    },
+                    "condition": -1.399999976158142,
+                    "craftPlan": "None",
+                    "id": 2948,
+                    "name": "ZZZZ_Bow_Composite_Lunar",
+                    "quantity": -1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": [
+                        "Craft_Upgrade_DamL2DurL2BalL2",
+                        "Craft_Upgrade_DamL2DurL2BalL2",
+                        "Craft_Upgrade_DamL2DurL2BalL2"
+                    ]
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 426
+                    },
+                    "condition": 1.0,
+                    "craftPlan": "None",
+                    "id": 1084,
+                    "name": "Throwable_ZaidFlare",
+                    "quantity": 64,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 121
+                    },
+                    "condition": 1.0,
+                    "craftPlan": "None",
+                    "id": 1047,
+                    "name": "Throwable_Decoy",
+                    "quantity": 38,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 14,
+                        "unknown2": 776
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 1030,
+                    "name": "Special_Hook",
+                    "quantity": -1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 898
+                    },
+                    "condition": 1.0,
+                    "craftPlan": "Craftplan_KurtBomb",
+                    "id": 1060,
+                    "name": "Throwable_KurtBomb",
+                    "quantity": 62,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 25,
+                        "unknown2": 751
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 2424,
+                    "name": "ZZZZ3_Mine",
+                    "quantity": 67,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": 44,
+                    "attributes": {
+                        "color": "platinum",
+                        "unknown1": 24,
+                        "unknown2": 769
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 3201,
+                    "name": "Firearm_Rifle_Retro_Gold",
+                    "quantity": 20,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 23,
+                        "unknown2": 751
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 453,
+                    "name": "Flashlight_Superlight",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "violet",
+                        "unknown1": 1,
+                        "unknown2": 922
+                    },
+                    "condition": 98.0,
+                    "craftPlan": "None",
+                    "id": 4456457,
+                    "name": "Melee_Saw_Blade",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": [
+                        "None",
+                        "None",
+                        "None",
+                        "None"
+                    ]
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "violet",
+                        "unknown1": 24,
+                        "unknown2": 102
+                    },
+                    "condition": 49.0,
+                    "craftPlan": "None",
+                    "id": 1342,
+                    "name": "ZZZZZ_MacheteBKorek2",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": [
+                        "None",
+                        "None",
+                        "None",
+                        "None"
+                    ]
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 686
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 3062,
+                    "name": "Event_Grandmas_Eggnog",
+                    "quantity": 95,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                }
+            ],
+            "items2": [],
+            "items3": [
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 785
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 998,
+                    "name": "misc_coffee",
+                    "quantity": 99,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": true,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 30
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 997,
+                    "name": "misc_cigarettes",
+                    "quantity": 99,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": true,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 560
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 269,
+                    "name": "Craft_Alcohol",
+                    "quantity": 10,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": true,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 996
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 274,
+                    "name": "Craft_Electronics",
+                    "quantity": 40,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "green",
+                        "unknown1": 23,
+                        "unknown2": 711
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 278,
+                    "name": "Craft_Insecticide",
+                    "quantity": 89,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "green",
+                        "unknown1": 24,
+                        "unknown2": 243
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 270,
+                    "name": "Craft_Batteries",
+                    "quantity": 92,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 23,
+                        "unknown2": 111
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 291,
+                    "name": "Craft_String",
+                    "quantity": 83,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 25,
+                        "unknown2": 32
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 292,
+                    "name": "Craft_Sugar",
+                    "quantity": 16,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 24,
+                        "unknown2": 495
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 273,
+                    "name": "Craft_DuctTape",
+                    "quantity": 58,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 25,
+                        "unknown2": 243
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 460,
+                    "name": "LockpickItem",
+                    "quantity": 30,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 991
+                    },
+                    "condition": 88.93187713623047,
+                    "craftPlan": "None",
+                    "id": 2134,
+                    "name": "ZZZZ3_CarPart_Test_Suspension_v5_05",
+                    "quantity": -1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "green",
+                        "unknown1": 25,
+                        "unknown2": 70
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 275,
+                    "name": "Craft_Gauze",
+                    "quantity": 66,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "green",
+                        "unknown1": 23,
+                        "unknown2": 402
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 294,
+                    "name": "Craft_TinCan",
+                    "quantity": 32,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "green",
+                        "unknown1": 24,
+                        "unknown2": 751
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 289,
+                    "name": "Craft_RazorBlade",
+                    "quantity": 116,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "blue",
+                        "unknown1": 24,
+                        "unknown2": 751
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 286,
+                    "name": "Craft_PowerCable",
+                    "quantity": 91,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "green",
+                        "unknown1": 25,
+                        "unknown2": 16
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 271,
+                    "name": "Craft_Bleach",
+                    "quantity": 29,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 23,
+                        "unknown2": 402
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 282,
+                    "name": "Craft_MetalScrap",
+                    "quantity": 999999,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 239
+                    },
+                    "condition": -1.100000023841858,
+                    "craftPlan": "None",
+                    "id": 310,
+                    "name": "Craft_Upgrade_DamL2DurL2BalL2",
+                    "quantity": 90,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 611
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 301,
+                    "name": "Craft_Upgrade_Dam",
+                    "quantity": 30,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 230
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 287,
+                    "name": "Craft_PrimeTissue",
+                    "quantity": 8,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 61
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 307,
+                    "name": "Craft_Upgrade_DamL2BalL2",
+                    "quantity": 6,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 713
+                    },
+                    "condition": -1.0499999523162842,
+                    "craftPlan": "None",
+                    "id": 308,
+                    "name": "Craft_Upgrade_DamL2Dur",
+                    "quantity": 2,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 640
+                    },
+                    "condition": -1.100000023841858,
+                    "craftPlan": "None",
+                    "id": 317,
+                    "name": "Craft_Upgrade_DurL2Dam",
+                    "quantity": 3,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 994
+                    },
+                    "condition": -1.0499999523162842,
+                    "craftPlan": "None",
+                    "id": 300,
+                    "name": "Craft_Upgrade_BalL2Dur",
+                    "quantity": 3,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 768
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 999,
+                    "name": "misc_cosmetics",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 856
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 298,
+                    "name": "Craft_Upgrade_BalL2",
+                    "quantity": 9,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 755
+                    },
+                    "condition": -1.0499999523162842,
+                    "craftPlan": "None",
+                    "id": 313,
+                    "name": "Craft_Upgrade_DurBal",
+                    "quantity": 6,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 413
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 998,
+                    "name": "misc_coffee",
+                    "quantity": 99,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 527
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 290,
+                    "name": "Craft_Shroom",
+                    "quantity": 40,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 377
+                    },
+                    "condition": -1.0499999523162842,
+                    "craftPlan": "None",
+                    "id": 312,
+                    "name": "Craft_Upgrade_Dur",
+                    "quantity": 30,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 667
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 297,
+                    "name": "Craft_Upgrade_Bal",
+                    "quantity": 30,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 234
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 283,
+                    "name": "Craft_Nails",
+                    "quantity": 55,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 701
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 285,
+                    "name": "Craft_PlasticTube",
+                    "quantity": 72,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 531
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 997,
+                    "name": "misc_cigarettes",
+                    "quantity": 21,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 312
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 293,
+                    "name": "Craft_Syringe",
+                    "quantity": 2,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 309
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 302,
+                    "name": "Craft_Upgrade_DamBal",
+                    "quantity": 4,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 363
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 318,
+                    "name": "Craft_VenomGland",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 1021
+                    },
+                    "condition": -1.100000023841858,
+                    "craftPlan": "None",
+                    "id": 316,
+                    "name": "Craft_Upgrade_DurL2BalL2",
+                    "quantity": 5,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 452
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 280,
+                    "name": "Craft_Lichen",
+                    "quantity": 12,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 591
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 998,
+                    "name": "misc_coffee",
+                    "quantity": 15,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 537
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 299,
+                    "name": "Craft_Upgrade_BalL2Dam",
+                    "quantity": 2,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 576
+                    },
+                    "condition": -1.100000023841858,
+                    "craftPlan": "None",
+                    "id": 314,
+                    "name": "Craft_Upgrade_DurL2",
+                    "quantity": 3,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 189
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 2425,
+                    "name": "ZZZZ3_misc_premium_cigarettes",
+                    "quantity": 10,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 719
+                    },
+                    "condition": -1.100000023841858,
+                    "craftPlan": "None",
+                    "id": 310,
+                    "name": "Craft_Upgrade_DamL2DurL2BalL2",
+                    "quantity": 30,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 923
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 288,
+                    "name": "Craft_PutrescentLiver",
+                    "quantity": 7,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 50
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 2157,
+                    "name": "ZZZZ3_Component_NutsBolts",
+                    "quantity": 46,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "blue",
+                        "unknown1": 23,
+                        "unknown2": 111
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 2156,
+                    "name": "ZZZZ3_Component_Lubricant",
+                    "quantity": 90,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "green",
+                        "unknown1": 24,
+                        "unknown2": 928
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 2161,
+                    "name": "ZZZZ3_Component_Wire",
+                    "quantity": 12,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 255
+                    },
+                    "condition": -1.0499999523162842,
+                    "craftPlan": "None",
+                    "id": 303,
+                    "name": "Craft_Upgrade_DamDur",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 309
+                    },
+                    "condition": -1.100000023841858,
+                    "craftPlan": "None",
+                    "id": 309,
+                    "name": "Craft_Upgrade_DamL2DurL2",
+                    "quantity": 5,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 886
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 2428,
+                    "name": "ZZZZ3_misc_premium_pouch",
+                    "quantity": 11,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 290
+                    },
+                    "condition": -1.0499999523162842,
+                    "craftPlan": "None",
+                    "id": 304,
+                    "name": "Craft_Upgrade_DamDurBal",
+                    "quantity": 4,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 150
+                    },
+                    "condition": 105.0,
+                    "craftPlan": "None",
+                    "id": 2133,
+                    "name": "ZZZZ3_CarPart_Test_Suspension_v4_04",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 461
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 2427,
+                    "name": "ZZZZ3_misc_premium_jewels",
+                    "quantity": 10,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 384
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 455,
+                    "name": "FuelBottle",
+                    "quantity": 17,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 8
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 295,
+                    "name": "Craft_ToxicPlant",
+                    "quantity": 11,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 849
+                    },
+                    "condition": 105.0,
+                    "craftPlan": "None",
+                    "id": 2133,
+                    "name": "ZZZZ3_CarPart_Test_Suspension_v4_04",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 960
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 1003,
+                    "name": "misc_pouch",
+                    "quantity": 18,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 748
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 1002,
+                    "name": "misc_jewels",
+                    "quantity": 15,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 612
+                    },
+                    "condition": 125.0,
+                    "craftPlan": "None",
+                    "id": 2122,
+                    "name": "ZZZZ3_CarPart_Test_Engine_v4_04",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 835
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 305,
+                    "name": "Craft_Upgrade_DamL2",
+                    "quantity": 4,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "green",
+                        "unknown1": 25,
+                        "unknown2": 16
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 2158,
+                    "name": "ZZZZ3_Component_Rubber",
+                    "quantity": 94,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 1006
+                    },
+                    "condition": 125.0,
+                    "craftPlan": "None",
+                    "id": 2122,
+                    "name": "ZZZZ3_CarPart_Test_Engine_v4_04",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 784
+                    },
+                    "condition": 23.751461029052734,
+                    "craftPlan": "None",
+                    "id": 2134,
+                    "name": "ZZZZ3_CarPart_Test_Suspension_v5_05",
+                    "quantity": 1,
+                    "repairs": 2,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 387
+                    },
+                    "condition": 69.66954803466797,
+                    "craftPlan": "None",
+                    "id": 2147,
+                    "name": "ZZZZ3_CarPart_Test_Turbo_v4_04",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 336
+                    },
+                    "condition": 105.0,
+                    "craftPlan": "None",
+                    "id": 2140,
+                    "name": "ZZZZ3_CarPart_Test_Tires_v4_04",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 682
+                    },
+                    "condition": 88.53522491455078,
+                    "craftPlan": "None",
+                    "id": 2114,
+                    "name": "ZZZZ3_CarPart_Test_Brakes_v4_04",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 926
+                    },
+                    "condition": 85.0,
+                    "craftPlan": "None",
+                    "id": 2147,
+                    "name": "ZZZZ3_CarPart_Test_Turbo_v4_04",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 292
+                    },
+                    "condition": 110.0,
+                    "craftPlan": "None",
+                    "id": 2116,
+                    "name": "ZZZZ3_CarPart_Test_Brakes_v5_05",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 955
+                    },
+                    "condition": 28.44999122619629,
+                    "craftPlan": "None",
+                    "id": 2114,
+                    "name": "ZZZZ3_CarPart_Test_Brakes_v4_04",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 240
+                    },
+                    "condition": 18.132150650024414,
+                    "craftPlan": "None",
+                    "id": 2148,
+                    "name": "ZZZZ3_CarPart_Test_Turbo_v5_05",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 449
+                    },
+                    "condition": 85.0,
+                    "craftPlan": "None",
+                    "id": 2147,
+                    "name": "ZZZZ3_CarPart_Test_Turbo_v4_04",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 36
+                    },
+                    "condition": 125.0,
+                    "craftPlan": "None",
+                    "id": 2122,
+                    "name": "ZZZZ3_CarPart_Test_Engine_v4_04",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 295
+                    },
+                    "condition": 105.0,
+                    "craftPlan": "None",
+                    "id": 2114,
+                    "name": "ZZZZ3_CarPart_Test_Brakes_v4_04",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "green",
+                        "unknown1": 25,
+                        "unknown2": 443
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 2159,
+                    "name": "ZZZZ3_Component_SteelTubing",
+                    "quantity": 83,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 240
+                    },
+                    "condition": 14.391881942749023,
+                    "craftPlan": "None",
+                    "id": 2148,
+                    "name": "ZZZZ3_CarPart_Test_Turbo_v5_05",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 298
+                    },
+                    "condition": 0.0,
+                    "craftPlan": "None",
+                    "id": 2141,
+                    "name": "ZZZZ3_CarPart_Test_Tires_v5_05",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 159
+                    },
+                    "condition": 85.0,
+                    "craftPlan": "None",
+                    "id": 2147,
+                    "name": "ZZZZ3_CarPart_Test_Turbo_v4_04",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 870
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 2160,
+                    "name": "ZZZZ3_Component_Synthetic",
+                    "quantity": 75,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 449
+                    },
+                    "condition": 60.75364685058594,
+                    "craftPlan": "None",
+                    "id": 2147,
+                    "name": "ZZZZ3_CarPart_Test_Turbo_v4_04",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 292
+                    },
+                    "condition": 61.2083740234375,
+                    "craftPlan": "None",
+                    "id": 2116,
+                    "name": "ZZZZ3_CarPart_Test_Brakes_v5_05",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 834
+                    },
+                    "condition": 104.77942657470703,
+                    "craftPlan": "None",
+                    "id": 2141,
+                    "name": "ZZZZ3_CarPart_Test_Tires_v5_05",
+                    "quantity": 1,
+                    "repairs": 1,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 898
+                    },
+                    "condition": 90.0,
+                    "craftPlan": "None",
+                    "id": 2148,
+                    "name": "ZZZZ3_CarPart_Test_Turbo_v5_05",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 217
+                    },
+                    "condition": 100.0,
+                    "craftPlan": "None",
+                    "id": 2132,
+                    "name": "ZZZZ3_CarPart_Test_Suspension_v3_03",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 1002
+                    },
+                    "condition": 105.0,
+                    "craftPlan": "None",
+                    "id": 2138,
+                    "name": "ZZZZ3_CarPart_Test_Tires_v3_03",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 681
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 296,
+                    "name": "Craft_UnderwaterAlgae",
+                    "quantity": 107,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "blue",
+                        "unknown1": 24,
+                        "unknown2": 751
+                    },
+                    "condition": -1.100000023841858,
+                    "craftPlan": "None",
+                    "id": 315,
+                    "name": "Craft_Upgrade_DurL2Bal",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 874
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 277,
+                    "name": "Craft_HunterGland",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 193
+                    },
+                    "condition": 85.0,
+                    "craftPlan": "None",
+                    "id": 2147,
+                    "name": "ZZZZ3_CarPart_Test_Turbo_v4_04",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 685
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 2162,
+                    "name": "ZZZZ3_Craft_PrimeGland",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 911
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 272,
+                    "name": "Craft_BomberKidney",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 407
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 281,
+                    "name": "Craft_LighterGas",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 319
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 301,
+                    "name": "Craft_Upgrade_Dam",
+                    "quantity": 11,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 654
+                    },
+                    "condition": -1.0499999523162842,
+                    "craftPlan": "None",
+                    "id": 312,
+                    "name": "Craft_Upgrade_Dur",
+                    "quantity": 8,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 1008
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 297,
+                    "name": "Craft_Upgrade_Bal",
+                    "quantity": 5,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 822
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 282,
+                    "name": "Craft_MetalScrap",
+                    "quantity": 247,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                }
+            ],
+            "quickSlots": [
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "platinum",
+                        "unknown1": 1,
+                        "unknown2": 852
+                    },
+                    "condition": 90.25,
+                    "craftPlan": "Craftplan_LightingRod",
+                    "id": 1119,
+                    "name": "ZZ2Patch_Melee_MacheteB4",
+                    "quantity": -1,
+                    "repairs": 4,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": [
+                        "Craft_Upgrade_DamL2DurL2BalL2",
+                        "Craft_Upgrade_DamL2DurL2BalL2",
+                        "Craft_Upgrade_DamL2DurL2BalL2"
+                    ]
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "violet",
+                        "unknown1": 1,
+                        "unknown2": 976
+                    },
+                    "condition": 33.0,
+                    "craftPlan": "None",
+                    "id": 2912,
+                    "name": "Gaas_Spanner",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": [
+                        "None",
+                        "None",
+                        "None"
+                    ]
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "violet",
+                        "unknown1": 1,
+                        "unknown2": 18
+                    },
+                    "condition": 54.5,
+                    "craftPlan": "None",
+                    "id": 2909,
+                    "name": "Gaas_ShortKnife",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": [
+                        "None",
+                        "None",
+                        "None"
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "name": "StunAttacks",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "Stunning",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "Multithrow",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "WeaponThrow",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "Health1",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "ThrowableDamage",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "Finisher",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "combatprof1",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "WeaponProficiency",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "ChargeAttack",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "GroundPound",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "DeathFromAbove",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "GroundPound2",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "Health2",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "Overpowered2b",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "SpinAttack",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "Stomp",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "SpinAttack2",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "KillFrenzy",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "combatprof2",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "Health3",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "SilentKill",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "UltimateFighter",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "Dodge",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "NageWaza",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "NageWaza2",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "Slide",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "DropKick",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "JumpOverZombie",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "HealthRegen1",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "LegBreaker",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "DropKick2",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "JumpOverZombie2",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "runningprof1",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "FastBreak",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "SafeLanding",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "Lookback",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "FastBreak2",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "SafeLanding2",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "Tackle",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "Tackle2",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "FastBreak3",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "runningprof2",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "WallRun",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "HealthRegen2",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "UltimateRunner",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "Survival101",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "BackpackUpgrade2",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "BlueprintsKnives",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "Potions",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "ShopDiscount1",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "BoostsExtender",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "BackpackUpgrade3",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "BlueprintsGrenades",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "ShopDiscount2",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "BlueprintsFirecrackers",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "ShopDiscount3",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "craftingexpertise",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "StatusTraps1",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "StatusTraps2",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "RepairLuck",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "NimbleHands",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "StatusCamouflage",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "StatusCamouflage2",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "StatusShield",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "StatusShieldCrafting",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "StatusHook",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "ElementalCrit",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "CraftingMaster",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "UltimateSurvivor",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "AutoSkill_ReputationLevel2",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "AutoSkill_ReputationLevel3",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "AutoSkill_ReputationLevel4",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "CarParts1",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "CarNitro1",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "CarNitro2",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "CarCage1",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "CarCage2",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "CarCage3",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "CarParts2",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "CarParts3",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "CarRammingBar1",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "CarRammingBar2",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "CarUVLights1",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "CarUVLights2",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "CarFuelTank1",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "CarSuspension",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "CarRepair1",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "CarParts4",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "CarElectricCage",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "CarFlamethrower",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "CarParts5",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "AutoSkill_LegendLevel25",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "AutoSkill_LegendLevel50",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "AutoSkill_LegendLevel75",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "AutoSkill_LegendLevel100",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "AutoSkill_LegendLevel175",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "AutoSkill_LegendLevel200",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "AutoSkill_LegendLevel225",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "AutoSkill_LegendLevel250",
+                "unknown": {
+                    "unknown001": 1,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "LegendSkill_UnarmedDamage",
+                "unknown": {
+                    "unknown001": 25,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "LegendSkill_OneHandedDamage",
+                "unknown": {
+                    "unknown001": 25,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "LegendSkill_TwoHandedDamage",
+                "unknown": {
+                    "unknown001": 25,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "LegendSkill_FirearmsDamage",
+                "unknown": {
+                    "unknown001": 25,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "LegendSkill_BowDamage",
+                "unknown": {
+                    "unknown001": 25,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "LegendSkill_ThrowingDamage",
+                "unknown": {
+                    "unknown001": 25,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "LegendSkill_MaxStamina",
+                "unknown": {
+                    "unknown001": 25,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "LegendSkill_MaxHealth",
+                "unknown": {
+                    "unknown001": 25,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "LegendSkill_HealthRegeneration",
+                "unknown": {
+                    "unknown001": 25,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            },
+            {
+                "name": "LegendSkill_HealingEfficiency",
+                "unknown": {
+                    "unknown001": 25,
+                    "unknown002": 0,
+                    "unknown003": 0
+                }
+            }
+        ],
+        "storage": {
+            "ammo": {
+                "items": []
+            },
+            "cash": 0,
+            "items1": [
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "platinum",
+                        "unknown1": 1,
+                        "unknown2": 111
+                    },
+                    "condition": 80.0,
+                    "craftPlan": "None",
+                    "id": 1606,
+                    "name": "Melee_BigHammerELegendary1",
+                    "quantity": -1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": [
+                        "None",
+                        "None",
+                        "None"
+                    ]
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "platinum",
+                        "unknown1": 1,
+                        "unknown2": 16
+                    },
+                    "condition": 80.0,
+                    "craftPlan": "None",
+                    "id": 1671,
+                    "name": "Melee_KnifeBLegendary1",
+                    "quantity": -1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": [
+                        "None",
+                        "None",
+                        "None"
+                    ]
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "platinum",
+                        "unknown1": 1,
+                        "unknown2": 16
+                    },
+                    "condition": 80.0,
+                    "craftPlan": "None",
+                    "id": 1177,
+                    "name": "zzz_Melee_BaseballBatAGenGlow",
+                    "quantity": -1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": [
+                        "None",
+                        "None",
+                        "None"
+                    ]
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "platinum",
+                        "unknown1": 8,
+                        "unknown2": 483
+                    },
+                    "condition": 66.25,
+                    "craftPlan": "None",
+                    "id": 3134,
+                    "name": "ZZZZ_Melee_BigHammer_Tactical_Gold",
+                    "quantity": -1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": [
+                        "Craft_Upgrade_DamDurBal",
+                        "Craft_Upgrade_DamL2DurL2",
+                        "Craft_Upgrade_DamDurBal"
+                    ]
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "platinum",
+                        "unknown1": 1,
+                        "unknown2": 881
+                    },
+                    "condition": 80.0,
+                    "craftPlan": "None",
+                    "id": 1210,
+                    "name": "zzz_Melee_BigHammerCGenGlow",
+                    "quantity": -1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": [
+                        "None",
+                        "None",
+                        "None"
+                    ]
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 866
+                    },
+                    "condition": 1.0,
+                    "craftPlan": "None",
+                    "id": 1948,
+                    "name": "Throwable_ThrowingAxeBLegendary2G",
+                    "quantity": 15,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": 1151,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 720
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 451,
+                    "name": "Firearm_ToyGun",
+                    "quantity": 0,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 290
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 2633,
+                    "name": "ZZZZ_Throwable_WaterDLC",
+                    "quantity": 4,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 400
+                    },
+                    "condition": 1.0,
+                    "craftPlan": "None",
+                    "id": 1079,
+                    "name": "Throwable_ThrowingKnifeAGen",
+                    "quantity": 55,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "orange",
+                        "unknown1": 1,
+                        "unknown2": 360
+                    },
+                    "condition": 0.0,
+                    "craftPlan": "None",
+                    "id": 617,
+                    "name": "Melee_Expcalibur",
+                    "quantity": -1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": [
+                        "None",
+                        "None",
+                        "None"
+                    ]
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 317
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 1050,
+                    "name": "Throwable_Dynamite",
+                    "quantity": 3,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 547
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 1082,
+                    "name": "Throwable_Water",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": 44,
+                    "attributes": {
+                        "color": "violet",
+                        "unknown1": 24,
+                        "unknown2": 665
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 444,
+                    "name": "Firearm_RifleAGen",
+                    "quantity": 20,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 1003
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 1059,
+                    "name": "Throwable_Fuel",
+                    "quantity": 20,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 836
+                    },
+                    "condition": 1.0,
+                    "craftPlan": "None",
+                    "id": 1075,
+                    "name": "Throwable_ThrowingAxeAGen",
+                    "quantity": 45,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": 45,
+                    "attributes": {
+                        "color": "blue",
+                        "unknown1": 17,
+                        "unknown2": 941
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 2965,
+                    "name": "Firearm_ShotgunAGen_AddOn_PostApo",
+                    "quantity": 0,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": 450
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": 44,
+                    "attributes": {
+                        "color": "orange",
+                        "unknown1": 24,
+                        "unknown2": 141
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 445,
+                    "name": "Firearm_RifleAGenOlive",
+                    "quantity": 0,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": 44,
+                    "attributes": {
+                        "color": "blue",
+                        "unknown1": 24,
+                        "unknown2": 403
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 2718,
+                    "name": "Firearm_RifleAGenSandPlastic",
+                    "quantity": 0,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": 2085,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 570
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 2240,
+                    "name": "ZZZZ3_Crossbow",
+                    "quantity": 0,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 599
+                    },
+                    "condition": 1.0,
+                    "craftPlan": "None",
+                    "id": 1068,
+                    "name": "Throwable_ShurikenAGen",
+                    "quantity": 30,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": 2927,
+                    "attributes": {
+                        "color": "orange",
+                        "unknown1": 23,
+                        "unknown2": 495
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 2935,
+                    "name": "Firearm_PistolASilenced",
+                    "quantity": 0,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": 2711
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "platinum",
+                        "unknown1": 1,
+                        "unknown2": 693
+                    },
+                    "condition": 118.5,
+                    "craftPlan": "None",
+                    "id": 3225,
+                    "name": "Spike_Weapon_First",
+                    "quantity": -1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": [
+                        "None",
+                        "None",
+                        "None"
+                    ]
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 330
+                    },
+                    "condition": 1.0,
+                    "craftPlan": "None",
+                    "id": 1041,
+                    "name": "Throwable_Btz_Flare",
+                    "quantity": 7,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "blue",
+                        "unknown1": 1,
+                        "unknown2": 246
+                    },
+                    "condition": 43.0,
+                    "craftPlan": "None",
+                    "id": 1779,
+                    "name": "Melee_ShortAxeELegendary2",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": [
+                        "None",
+                        "None"
+                    ]
+                },
+                {
+                    "ammoId": 43,
+                    "attributes": {
+                        "color": "blue",
+                        "unknown1": 1,
+                        "unknown2": 32
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 2661,
+                    "name": "ZZZZZ_Firearm_RevolverQuickshooter",
+                    "quantity": 0,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": 43,
+                    "attributes": {
+                        "color": "blue",
+                        "unknown1": 1,
+                        "unknown2": 570
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 2663,
+                    "name": "ZZZZZ_Firearm_RevolverSixshooter",
+                    "quantity": 0,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": 43,
+                    "attributes": {
+                        "color": "orange",
+                        "unknown1": 1,
+                        "unknown2": 228
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 435,
+                    "name": "Firearm_Rais_Gun",
+                    "quantity": 0,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 887
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 2434,
+                    "name": "ZZZZ3_Throwable_SuperZombieGrenade",
+                    "quantity": 4,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 822
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 2242,
+                    "name": "ZZZZ3_DevCraft3",
+                    "quantity": -1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 561
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 1015,
+                    "name": "Potion_TarantulaPotion",
+                    "quantity": 5,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "platinum",
+                        "unknown1": 1,
+                        "unknown2": 243
+                    },
+                    "condition": 112.0,
+                    "craftPlan": "None",
+                    "id": 921,
+                    "name": "Melee_ShortSwordC2",
+                    "quantity": -1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": [
+                        "Craft_Upgrade_DamL2DurL2BalL2",
+                        "Craft_Upgrade_DamL2DurL2BalL2",
+                        "Craft_Upgrade_DamL2DurL2BalL2"
+                    ]
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "platinum",
+                        "unknown1": 1,
+                        "unknown2": 565
+                    },
+                    "condition": 70.0,
+                    "craftPlan": "None",
+                    "id": 1315,
+                    "name": "zzz_Melee_ShortSwordCGenPearl",
+                    "quantity": -1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": [
+                        "None",
+                        "None",
+                        "None"
+                    ]
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "platinum",
+                        "unknown1": 1,
+                        "unknown2": 83
+                    },
+                    "condition": 110.0,
+                    "craftPlan": "None",
+                    "id": 1140,
+                    "name": "zzz01_Melee_HrSkullmaceA",
+                    "quantity": -1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": [
+                        "None",
+                        "None",
+                        "None"
+                    ]
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "platinum",
+                        "unknown1": 1,
+                        "unknown2": 536
+                    },
+                    "condition": 110.0,
+                    "craftPlan": "None",
+                    "id": 1140,
+                    "name": "zzz01_Melee_HrSkullmaceA",
+                    "quantity": -1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": [
+                        "None",
+                        "None",
+                        "None"
+                    ]
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 714
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 422,
+                    "name": "DevCraftSquirrelSuit",
+                    "quantity": 1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 108
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 2433,
+                    "name": "ZZZZ3_Throwable_Supermolotov",
+                    "quantity": 7,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 43
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 1016,
+                    "name": "Potion_WolfPotion",
+                    "quantity": 32,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 442
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 1012,
+                    "name": "Potion_AntPotion",
+                    "quantity": 54,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "platinum",
+                        "unknown1": 1,
+                        "unknown2": 769
+                    },
+                    "condition": 80.0,
+                    "craftPlan": "None",
+                    "id": 1137,
+                    "name": "zzz01_Melee_HrHlAxeD",
+                    "quantity": -1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": [
+                        "None",
+                        "None",
+                        "None"
+                    ]
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "platinum",
+                        "unknown1": 1,
+                        "unknown2": 95
+                    },
+                    "condition": 80.0,
+                    "craftPlan": "None",
+                    "id": 1143,
+                    "name": "zzz01_Melee_HrSwordF",
+                    "quantity": -1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": [
+                        "None",
+                        "None",
+                        "None"
+                    ]
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "platinum",
+                        "unknown1": 1,
+                        "unknown2": 31
+                    },
+                    "condition": 80.0,
+                    "craftPlan": "None",
+                    "id": 1189,
+                    "name": "zzz_Melee_BaseballBatAGenPearl",
+                    "quantity": -1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": [
+                        "None",
+                        "None",
+                        "None"
+                    ]
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "platinum",
+                        "unknown1": 1,
+                        "unknown2": 581
+                    },
+                    "condition": 80.0,
+                    "craftPlan": "None",
+                    "id": 1237,
+                    "name": "zzz_Melee_KnifeCGenPearl",
+                    "quantity": -1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": [
+                        "None",
+                        "None",
+                        "None"
+                    ]
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "platinum",
+                        "unknown1": 1,
+                        "unknown2": 486
+                    },
+                    "condition": 80.0,
+                    "craftPlan": "None",
+                    "id": 1213,
+                    "name": "zzz_Melee_BigHammerCGenPearl",
+                    "quantity": -1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": [
+                        "None",
+                        "None",
+                        "None"
+                    ]
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "platinum",
+                        "unknown1": 1,
+                        "unknown2": 469
+                    },
+                    "condition": 70.0,
+                    "craftPlan": "None",
+                    "id": 1315,
+                    "name": "zzz_Melee_ShortSwordCGenPearl",
+                    "quantity": -1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": [
+                        "None",
+                        "None",
+                        "None"
+                    ]
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "platinum",
+                        "unknown1": 1,
+                        "unknown2": 697
+                    },
+                    "condition": 80.0,
+                    "craftPlan": "None",
+                    "id": 921,
+                    "name": "Melee_ShortSwordC2",
+                    "quantity": -1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": [
+                        "None",
+                        "None",
+                        "None"
+                    ]
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "platinum",
+                        "unknown1": 1,
+                        "unknown2": 85
+                    },
+                    "condition": 80.0,
+                    "craftPlan": "None",
+                    "id": 1137,
+                    "name": "zzz01_Melee_HrHlAxeD",
+                    "quantity": -1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": [
+                        "None",
+                        "None",
+                        "None"
+                    ]
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "platinum",
+                        "unknown1": 1,
+                        "unknown2": 767
+                    },
+                    "condition": 80.0,
+                    "craftPlan": "None",
+                    "id": 1237,
+                    "name": "zzz_Melee_KnifeCGenPearl",
+                    "quantity": -1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": [
+                        "None",
+                        "None",
+                        "None"
+                    ]
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "platinum",
+                        "unknown1": 1,
+                        "unknown2": 22
+                    },
+                    "condition": 80.0,
+                    "craftPlan": "None",
+                    "id": 1119,
+                    "name": "ZZ2Patch_Melee_MacheteB4",
+                    "quantity": -1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": [
+                        "None",
+                        "None",
+                        "None"
+                    ]
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "platinum",
+                        "unknown1": 1,
+                        "unknown2": 562
+                    },
+                    "condition": 70.0,
+                    "craftPlan": "None",
+                    "id": 1261,
+                    "name": "zzz_Melee_MacheteDHq3",
+                    "quantity": -1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": [
+                        "None",
+                        "None",
+                        "None"
+                    ]
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "platinum",
+                        "unknown1": 1,
+                        "unknown2": 185
+                    },
+                    "condition": 80.0,
+                    "craftPlan": "None",
+                    "id": 1137,
+                    "name": "zzz01_Melee_HrHlAxeD",
+                    "quantity": -1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": [
+                        "None",
+                        "None",
+                        "None"
+                    ]
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "platinum",
+                        "unknown1": 1,
+                        "unknown2": 234
+                    },
+                    "condition": 70.0,
+                    "craftPlan": "None",
+                    "id": 1315,
+                    "name": "zzz_Melee_ShortSwordCGenPearl",
+                    "quantity": -1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": [
+                        "None",
+                        "None",
+                        "None"
+                    ]
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "platinum",
+                        "unknown1": 1,
+                        "unknown2": 243
+                    },
+                    "condition": 80.0,
+                    "craftPlan": "None",
+                    "id": 1143,
+                    "name": "zzz01_Melee_HrSwordF",
+                    "quantity": -1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": [
+                        "None",
+                        "None",
+                        "None"
+                    ]
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "platinum",
+                        "unknown1": 1,
+                        "unknown2": 355
+                    },
+                    "condition": 80.0,
+                    "craftPlan": "None",
+                    "id": 1237,
+                    "name": "zzz_Melee_KnifeCGenPearl",
+                    "quantity": -1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": [
+                        "None",
+                        "None",
+                        "None"
+                    ]
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "platinum",
+                        "unknown1": 1,
+                        "unknown2": 914
+                    },
+                    "condition": 80.0,
+                    "craftPlan": "None",
+                    "id": 1119,
+                    "name": "ZZ2Patch_Melee_MacheteB4",
+                    "quantity": -1,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": [
+                        "None",
+                        "None",
+                        "None"
+                    ]
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 1003
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 1059,
+                    "name": "Throwable_Fuel",
+                    "quantity": 79,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": 45,
+                    "attributes": {
+                        "color": "blue",
+                        "unknown1": 24,
+                        "unknown2": 751
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 2965,
+                    "name": "Firearm_ShotgunAGen_AddOn_PostApo",
+                    "quantity": 0,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": 2723
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 239
+                    },
+                    "condition": 1.0,
+                    "craftPlan": "None",
+                    "id": 2682,
+                    "name": "zzzzz_Throwable_ThrowingAxeCGenGreen",
+                    "quantity": 5,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 959
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 62,
+                    "name": "Cloak",
+                    "quantity": 32,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 959
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 62,
+                    "name": "Cloak",
+                    "quantity": 32,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                },
+                {
+                    "ammoId": -1,
+                    "attributes": {
+                        "color": "white",
+                        "unknown1": 0,
+                        "unknown2": 959
+                    },
+                    "condition": -1.0,
+                    "craftPlan": "None",
+                    "id": 62,
+                    "name": "Cloak",
+                    "quantity": 22,
+                    "repairs": 0,
+                    "unknown": {
+                        "unknown002": 0,
+                        "unknown004": 0,
+                        "unknown006": false,
+                        "unknown007": false,
+                        "unknown008": -1
+                    },
+                    "upgradeSockets": []
+                }
+            ],
+            "items2": [],
+            "items3": []
+        },
+        "timedBuffs": [
+            {
+                "duration": 43.9691162109375,
+                "name": "Halloween7",
+                "stacks": 1
+            },
+            {
+                "duration": 1.2110595703125,
+                "name": "IncreaseMoveSpeedInc",
+                "stacks": 6
+            },
+            {
+                "duration": 7.3792724609375,
+                "name": "Christmas8_Speed",
+                "stacks": 1
+            }
+        ]
+    }
+}

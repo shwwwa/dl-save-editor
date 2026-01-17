@@ -1,0 +1,6 @@
+{
+    "daytime": {
+        "daysElapsed": 2,
+        "timeOfDay": 0.7647720575332642
+    }
+}

@@ -1,0 +1,10 @@
+[buffs.Slide_skill]
+name = "Slide"
+[buffs.StunAttacks_skill]
+name = "Stun"
+[buffs.Dodge_skill]
+name = "Dodge"
+[buffs.Stunning_skill]
+name = "Kick Stun"
+[buffs.BackpackUpgrade2_skill]
+name = "Backpacker"
