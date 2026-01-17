@@ -16,13 +16,12 @@ fn main() -> eframe::Result {
         ..Default::default()
     };
 
-    let save: Save;
     let save_file_path = "unknown.json";
     let buff_translations_path = "buffs.toml";
     //let content = std::fs::read_to_string(file_path).unwrap();
     //println!("content: {content}");
 
-    match File::open(save_file_path) {
+    let save: Save = match File::open(save_file_path) {
         Ok(file) => {
             let reader = BufReader::new(file);
             save = serde_json::from_reader(reader).unwrap();
@@ -32,7 +31,7 @@ fn main() -> eframe::Result {
             eprintln!("Couldn't open the file {save_file_path}: {err}");
             std::process::exit(1);
         }
-    }
+    };
 
     let buff_translations = match buff::BuffTranslations::load(buff_translations_path) {
         Ok(buff_translations) => buff_translations,
