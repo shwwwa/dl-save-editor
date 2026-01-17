@@ -209,40 +209,42 @@ impl MyApp {
         });
     }
 
-    /** Show dropped files if not empty. */
-    fn show_dropped_files(&self, ui: &mut egui::Ui) {
-        ui.group(|ui| {
-            ui.label(egui::RichText::new("Dropped files:").strong());
+    /*
+        /** Show dropped files if not empty. */
+        fn show_dropped_files(&self, ui: &mut egui::Ui) {
+            ui.group(|ui| {
+                ui.label(egui::RichText::new("Dropped files:").strong());
 
-            for file in &self.dropped_files {
-                let mut info: String;
+                for file in &self.dropped_files {
+                    let mut info: String;
 
-                // Path or name
-                if let Some(path) = &file.path {
-                    info = path.display().to_string();
-                } else if !file.name.is_empty() {
-                    info = file.name.clone();
-                } else {
-                    info = "unknown file".to_owned();
+                    // Path or name
+                    if let Some(path) = &file.path {
+                        info = path.display().to_string();
+                    } else if !file.name.is_empty() {
+                        info = file.name.clone();
+                    } else {
+                        info = "unknown file".to_owned();
+                    }
+
+                    // Extra info
+                    let mut extras = Vec::new();
+                    if !file.mime.is_empty() {
+                        extras.push(format!("type: {}", file.mime));
+                    }
+                    if let Some(bytes) = &file.bytes {
+                        extras.push(format!("{} bytes", bytes.len()));
+                    }
+
+                    if !extras.is_empty() {
+                        info += &format!("  ({})", extras.join(", "));
+                    }
+
+                    ui.label(info);
                 }
-
-                // Extra info
-                let mut extras = Vec::new();
-                if !file.mime.is_empty() {
-                    extras.push(format!("type: {}", file.mime));
-                }
-                if let Some(bytes) = &file.bytes {
-                    extras.push(format!("{} bytes", bytes.len()));
-                }
-
-                if !extras.is_empty() {
-                    info += &format!("  ({})", extras.join(", "));
-                }
-
-                ui.label(info);
-            }
-        });
+    });
     }
+        */
 }
 
 impl eframe::App for MyApp {
@@ -292,22 +294,24 @@ impl eframe::App for MyApp {
             ui.separator();
             // Show dropped files
             if !self.dropped_files.is_empty() {
-                self.show_dropped_files(ui);
+                // self.show_dropped_files(ui);
             }
         });
+        /*
+            // Drag & drop preview overlay + collection
+            preview_files_being_dropped(ctx);
 
-        // Drag & drop preview overlay + collection
-        preview_files_being_dropped(ctx);
-
-        // Collect the dropped files when drop is completed
-        ctx.input(|input| {
+            // Collect the dropped files when drop is completed
+            ctx.input(|input| {
             if !input.raw.dropped_files.is_empty() {
-                self.dropped_files = input.raw.dropped_files.clone();
-            }
+            self.dropped_files = input.raw.dropped_files.clone();
+        }
         });
+            */
     }
 }
 
+/* DISABLED
 fn preview_files_being_dropped(ctx: &egui::Context) {
     use egui::{Align2, Color32, FontId, Id, LayerId, Order};
 
@@ -346,3 +350,5 @@ fn preview_files_being_dropped(ctx: &egui::Context) {
         Color32::WHITE,
     );
 }
+
+*/
