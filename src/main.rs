@@ -11,7 +11,7 @@ use std::{fs::File, io::BufReader};
 fn main() -> eframe::Result {
     let options = eframe::NativeOptions {
         viewport: egui::ViewportBuilder::default()
-            .with_inner_size([640.0, 240.0]) // wide enough for the drag-drop overlay text
+            .with_inner_size([640.0, 840.0])
             .with_drag_and_drop(true),
         ..Default::default()
     };
@@ -43,25 +43,36 @@ fn main() -> eframe::Result {
     };
 
     eframe::run_native(
-        "Native file dialogs and drag-and-drop files",
+        "Dying Light Save Editor",
         options,
         Box::new(|_cc| {
             Ok(Box::new(MyApp {
                 dropped_files: vec![],
                 picked_path: None,
+                show_about: false,
                 save,
                 buff_translations,
+                settings: AppSettings::default(),
             }))
         }),
     )
 }
 
 #[derive(Default)]
+struct AppSettings {
+    show_debug_info: bool,
+    dark_mode: bool,
+    auto_reload: bool,
+}
+
+#[derive(Default)]
 struct MyApp {
     dropped_files: Vec<egui::DroppedFile>,
     picked_path: Option<String>,
+    show_about: bool,
     save: Save,
     buff_translations: BuffTranslations,
+    settings: AppSettings,
 }
 
 impl MyApp {
@@ -95,7 +106,7 @@ impl MyApp {
 
             for buff in &self.save.player.buffs {
                 if buff.stacks <= 0 {
-                    continue; // skip inactive
+                    continue;
                 }
 
                 ui.horizontal(|ui| {
@@ -249,9 +260,57 @@ impl MyApp {
 
 impl eframe::App for MyApp {
     fn update(&mut self, ctx: &egui::Context, _frame: &mut eframe::Frame) {
+        if self.settings.dark_mode {
+            ctx.set_visuals(egui::Visuals::dark());
+        } else {
+            ctx.set_visuals(egui::Visuals::light());
+        }
+
+        // Top menu bar
+        egui::TopBottomPanel::top("top_menu").show(ctx, |ui| {
+            egui::MenuBar::new().ui(ui, |ui| {
+                ui.menu_button("File", |ui| {
+                    if ui.button("Open...").clicked() {
+                        // TODO: implement file picker
+                        ui.close();
+                    }
+
+                    if ui.button("Save").clicked() {
+                        ui.close();
+                    }
+
+                    ui.separator();
+
+                    if ui.button("Exit").clicked() {
+                        ctx.send_viewport_cmd(egui::ViewportCommand::Close);
+                    }
+                });
+
+                ui.menu_button("Settings", |ui| {
+                    ui.checkbox(&mut self.settings.show_debug_info, "Show debug information");
+                    ui.checkbox(&mut self.settings.dark_mode, "Dark mode (experimental)");
+                    ui.checkbox(&mut self.settings.auto_reload, "Auto-reload save on change");
+
+                    ui.separator();
+
+                    if ui.button("Reset settings").clicked() {
+                        self.settings = Default::default();
+                        ui.close();
+                    }
+                });
+
+                ui.menu_button("About", |ui| {
+                    if ui.button("About save editor...").clicked() {
+                        self.show_about = true;
+                        ui.close();
+                    }
+                });
+            });
+        });
+
         egui::CentralPanel::default().show(ctx, |ui| {
             ui.set_min_width(600.);
-            ui.heading("File Drop & Pick Demo");
+            ui.heading("Dying Light Save Editor");
             ui.separator();
 
             // Show picked file (via dialog)
@@ -294,9 +353,31 @@ impl eframe::App for MyApp {
             ui.separator();
             // Show dropped files
             if !self.dropped_files.is_empty() {
-                // self.show_dropped_files(ui);
+                //self.show_dropped_files(ui);
             }
         });
+
+        // About window logic
+        egui::Window::new("About Save Viewer")
+            .open(&mut self.show_about)
+            .resizable(false)
+            .collapsible(false)
+            .anchor(egui::Align2::CENTER_CENTER, [0.0, 0.0])
+            .show(ctx, |ui| {
+                ui.vertical_centered(|ui| {
+                    ui.heading("Dying Light Save Viewer");
+                    ui.label("Version 0.1.0");
+                    ui.add_space(12.0);
+
+                    ui.label(egui::RichText::new("Made by caffidev").strong());
+                    ui.label("A simple save file viewer/editor for Dying Light.");
+                    ui.add_space(8.0);
+
+                    ui.hyperlink_to("GitHub", "https://github.com/shwwwa/dl-save-editor");
+                    ui.add_space(12.0);
+                });
+            });
+
         /*
             // Drag & drop preview overlay + collection
             preview_files_being_dropped(ctx);
