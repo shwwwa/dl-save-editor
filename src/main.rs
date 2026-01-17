@@ -24,7 +24,7 @@ fn main() -> eframe::Result {
     let save: Save = match File::open(save_file_path) {
         Ok(file) => {
             let reader = BufReader::new(file);
-            save = serde_json::from_reader(reader).unwrap();
+            serde_json::from_reader(reader).unwrap()
             //println!("Save: {save:#?}");
         }
         Err(err) => {
