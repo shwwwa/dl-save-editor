@@ -1,3 +1,5 @@
+use core::str::FromStr;
+
 use serde::{Deserialize, Serialize};
 
 #[derive(Deserialize, Serialize, PartialEq, Clone, Debug, Default)]
@@ -110,4 +112,33 @@ pub struct Player {
     pub skills: Vec<Skill>,
     pub storage: Storage,
     pub timed_buffs: Vec<TimedBuff>,
+}
+
+/** Rarity of the item. */
+#[derive(Debug, PartialEq)]
+pub enum Rarity {
+    White,
+    Green,
+    Blue,
+    Purple,
+    Orange,
+    /** For some reason, has yellow-ish color */
+    Platinum,
+}
+
+impl FromStr for Rarity {
+    type Err = ();
+
+    fn from_str(input: &str) -> Result<Rarity, Self::Err> {
+        match input {
+            "white" => Ok(Rarity::White),
+            "green" => Ok(Rarity::Green),
+            "blue" => Ok(Rarity::Blue),
+            "purple" => Ok(Rarity::Purple),
+            "orange" => Ok(Rarity::Orange),
+            "platinum" => Ok(Rarity::Platinum),
+            /* shouldn't happen, left for un=safety so i can explore this theme further later */
+            _ => Err(()),
+        }
+    }
 }
