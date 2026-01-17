@@ -58,11 +58,20 @@ fn main() -> eframe::Result {
     )
 }
 
-#[derive(Default)]
 struct AppSettings {
     show_debug_info: bool,
     dark_mode: bool,
     auto_reload: bool,
+}
+
+impl Default for AppSettings {
+    fn default() -> Self {
+        AppSettings {
+            show_debug_info: false,
+            dark_mode: true,
+            auto_reload: false,
+        }
+    }
 }
 
 #[derive(Default)]
@@ -80,8 +89,18 @@ impl MyApp {
     fn show_daytime_stats(&self, ui: &mut egui::Ui) {
         ui.group(|ui| {
             ui.heading("Daytime stats");
-            ui.label(format!("Days elapsed: {}", self.save.daytime.days_elapsed));
-            ui.label(format!("Time of day: {:.3}", self.save.daytime.time_of_day));
+            ui.horizontal(|ui| {
+                ui.label("Days elapsed:".to_string());
+                ui.label(
+                    egui::RichText::new(format!("{}", self.save.daytime.days_elapsed)).strong(),
+                );
+            });
+            ui.horizontal(|ui| {
+                ui.label("Time of day:".to_string());
+                ui.label(
+                    egui::RichText::new(format!("{:.3}", self.save.daytime.time_of_day)).strong(),
+                );
+            });
         });
     }
 
@@ -361,6 +380,7 @@ impl eframe::App for MyApp {
         egui::Window::new("About Save Viewer")
             .open(&mut self.show_about)
             .resizable(false)
+            .title_bar(true)
             .collapsible(false)
             .anchor(egui::Align2::CENTER_CENTER, [0.0, 0.0])
             .show(ctx, |ui| {
