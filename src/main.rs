@@ -196,7 +196,7 @@ impl MyApp {
                     ui.label(
                         egui::RichText::new(format!("{:2}", i + 1))
                             .monospace()
-                            .background_color(egui::Color32::from_gray(60))
+                            .background_color(save::get_color(item))
                             .strong(),
                     );
                     ui.label(&item.name);

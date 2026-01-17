@@ -1,5 +1,6 @@
 use core::str::FromStr;
 
+use egui::Color32;
 use serde::{Deserialize, Serialize};
 
 #[derive(Deserialize, Serialize, PartialEq, Clone, Debug, Default)]
@@ -120,7 +121,7 @@ pub enum Rarity {
     White,
     Green,
     Blue,
-    Purple,
+    Violet,
     Orange,
     /** For some reason, has yellow-ish color */
     Platinum,
@@ -134,11 +135,46 @@ impl FromStr for Rarity {
             "white" => Ok(Rarity::White),
             "green" => Ok(Rarity::Green),
             "blue" => Ok(Rarity::Blue),
-            "purple" => Ok(Rarity::Purple),
+            "violet" => Ok(Rarity::Violet),
             "orange" => Ok(Rarity::Orange),
             "platinum" => Ok(Rarity::Platinum),
             /* shouldn't happen, left for un=safety so i can explore this theme further later */
             _ => Err(()),
+        }
+    }
+}
+
+impl Rarity {
+    #[allow(dead_code)]
+    fn to_string(&self) -> String {
+        match self {
+            Rarity::White => "white".to_string(),
+            Rarity::Green => "green".to_string(),
+            Rarity::Blue => "blue".to_string(),
+            Rarity::Violet => "violet".to_string(),
+            Rarity::Orange => "orange".to_string(),
+            Rarity::Platinum => "platinum".to_string(),
+        }
+    }
+
+    fn to_color(&self) -> Color32 {
+        match self {
+            Rarity::White => Color32::WHITE,
+            Rarity::Green => Color32::GREEN,
+            Rarity::Blue => Color32::from_rgb(80, 160, 255),
+            Rarity::Violet => Color32::from_rgb(200, 100, 255),
+            Rarity::Orange => Color32::from_rgb(255, 160, 60),
+            Rarity::Platinum => Color32::from_rgb(255, 255, 0),
+        }
+    }
+}
+
+pub fn get_color(item: &Item) -> Color32 {
+    match Rarity::from_str(&item.attributes.color) {
+        Ok(rarity) => rarity.to_color(),
+        Err(_) => {
+            eprintln!("unknown color found: {0}", item.attributes.color);
+            Rarity::White.to_color()
         }
     }
 }
