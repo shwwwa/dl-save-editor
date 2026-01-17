@@ -1,3 +1,4 @@
+# --- Skills ---
 [buffs.Slide_skill]
 name = "Slide"
 [buffs.StunAttacks_skill]
@@ -8,3 +9,91 @@ name = "Dodge"
 name = "Kick Stun"
 [buffs.BackpackUpgrade2_skill]
 name = "Backpacker"
+
+# --- Timed buffs as of 1.47 ---
+[buffs.IncreaseMoveSpeedInc]
+name = "Kuai Stacks Buff"
+description = "Increases player speed with each stack (10s/x10)."
+[buffs.Cloak]
+name = "Cloak Potion Buff"
+[buffs.InfiniteFitnesAndSpeedIncreaseLvl1]
+name = "Speed Booster Buff"
+[buffs.InfiniteFitnesAndSpeedIncreaseLvl2]
+name = "Speed Booster Extended Buff"
+[buffs.InfiniteFitnesAndSpeedIncreaseLvl1Hard]
+name = "Speed Booster Buff (hard)"
+[buffs.InfiniteFitnesAndSpeedIncreaseLvl2Hard]
+name = "Speed Booster Extended Buff (hard)"
+[buffs.InfiniteFitnesAndSpeedIncreaseLvl1Btz]
+name = "Speed Booster Buff (btz)"
+[buffs.InfiniteFitnesAndSpeedIncreaseLvl2Btz]
+name = "Speed Booster Extended Buff (btz)"
+[buffs.NightVisionAndNightDamageBoostLvl1]
+name = "Night Vision Booster Buff"
+description = "Provides night vision and increases night damage x1.25 (45s)."
+[buffs.NightVisionAndNightDamageBoostLvl2]
+name = "Night Vision Booster Extended Buff"
+description = "Provides night vision and increases night damage x1.25 (90s)."
+[buffs.NightVisionAndNightDamageBoostLvl1Hard]
+name = "Night Vision Booster Buff (hard)"
+description = "Provides night vision and increases night damage x1.25 (20s)."
+[buffs.NightVisionAndNightDamageBoostLvl2Hard]
+name = "Night Vision Booster Extended Buff (hard)"
+description = "Provides night vision and increases night damage x1.25 (30s)."
+[buffs.InfiniteStaminaLvl1]
+name = "Stamina Booster Buff"
+[buffs.InfiniteStaminaLvl2]
+name = "Stamina Booster Extended Buff"
+[buffs.InfiniteStaminaLvl1Hard]
+name = "Stamina Booster Buff (hard)"
+[buffs.InfiniteStaminaLvl2Hard]
+name = "Stamina Booster Extended Buff (hard)"
+# -- Event Buffs --
+[buffs.Eggnog]
+name = "Eggnog Potion Buff"
+description = "Provides infinite agility/power stamina, damage reduction x0.8, increases player speed, adds 1% of health and drunk status, increases saturation x1.45 and adds blur motion (120s)."
+# -- Hellraid Buffs --
+
+# Hidden effects
+[buffs.FoodSmall]
+name = "Small Food"
+description = "Gives 5 health when given."
+[buffs.FoodNormal]
+name = "Normal Food"
+description = "Gives 10 health when given."
+[buffs.FoodLarge]
+name = "Large Food"
+description = "Gives 15 health when given."
+[buffs.HealingWater]
+name = "Healing Water"
+description = "Gives 10% of max health when given."
+
+[buffs.Ghul]
+name = "Night Hunter Booster Resolver"
+description = "Gives night hunter effects when given."
+[buffs.GhulHard]
+name = "Night Hunter Booster Resolver (hard)"
+description = "Gives night hunter effects when given."
+[buffs.InfiniteFitnesAndSpeedIncrease]
+name = "Speed Booster Resolver"
+description = "Gives speed booster effects when given."
+[buffs.InfiniteFitnesAndSpeedIncreaseHard]
+name = "Speed Booster Resolver (hard)"
+description = "Gives speed booster effects when given."
+[buffs.InfiniteFitnesAndSpeedIncreaseBtz]
+name = "Speed Booster Resolver (btz)"
+description = "Gives speed booster effects when given."
+[buffs.NightVisionAndNightDamageBoost]
+name = "Night Vision Booster Resolver"
+description = "Gives night vision booster effects when given."
+[buffs.NightVisionAndNightDamageBoostHard]
+name = "Night Vision Booster Resolver (hard)"
+description = "Gives night vision booster effects when given."
+[buffs.InfiniteStamina]
+name = "Stamina Booster Resolver"
+description = "Gives stamina booster effects when given."
+[buffs.InfiniteStaminaHard]
+name = "Stamina Booster Resolver (hard)"
+description = "Gives stamina booster effects when given."
+# -- Event Buffs --
+# -- Hellraid Buffs --
