@@ -48,13 +48,83 @@ name = "Stamina Booster Extended Buff"
 name = "Stamina Booster Buff (hard)"
 [buffs.InfiniteStaminaLvl2Hard]
 name = "Stamina Booster Extended Buff (hard)"
-# -- Event Buffs --
-[buffs.Eggnog]
-name = "Eggnog Potion Buff"
-description = "Provides infinite agility/power stamina, damage reduction x0.8, increases player speed, adds 1% of health and drunk status, increases saturation x1.45 and adds blur motion (120s)."
-# -- Hellraid Buffs --
 
-# Hidden effects
+[buffs.Drunk]
+name = "Drunk Effect"
+description = "You are drunk. Literally."
+# -- Event Buffs --
+[buffs.Halloween1]
+name = "Pumpkin Buff (Halloween1)"
+description = "Provides increased player speed and pounces the screen for 2s (75s)."
+[buffs.Halloween2]
+name = "Pumpkin Buff (Halloween2)"
+description = "Reverts controls and messes up the screen for 2s (15s)."
+[buffs.Halloween3]
+name = "Pumpkin Buff (Halloween3)"
+description = "Doubles damage the player deals and gives night vision for 2s (75s)."
+[buffs.Halloween4]
+name = "Pumpkin Buff (Halloween4)"
+description = "You now are drunk. And knocked-out... (15s+5s)."
+[buffs.Halloween5]
+name = "Pumpkin Buff (Halloween5)"
+description = "Decreases stamina consumption and gives gre-like effect for 2s (75s)."
+[buffs.Halloween6]
+name = "Pumpkin Buff (Halloween6)"
+description = "Turns the screen 180 and messes up the screen for 2s (15s)."
+[buffs.Halloween7]
+name = "Pumpkin Buff (Halloween7)"
+description = "Doubles the damage, increases player's speed, decreases stamina consumption, gives night vision (150s)."
+[buffs.Eggnog]
+name = "Eggnog Buff"
+description = "Provides infinite agility/power stamina, damage reduction x0.8, increases player speed, adds 1% of health and drunk status, increases saturation and adds blur motion (120s)."
+[buffs.GREBoost]
+name = "GREcipe Buff"
+description = "Provides infinite agility/power stamina, increases player speed, adds 25% of health, increases saturation and adds blur motion (60s)."
+# -- Hellraid Buffs --
+# - Potions -
+[buffs.Hellraid_Speed]
+name = "Potion of Speed Buff"
+description = "Provides increased player speed (30s)."
+[buffs.Hellraid_Damage]
+name = "Potion of Damage Buff"
+description = "Provides doubled damage the player deals (30s+diff)."
+[buffs.Hellraid_Armor]
+name = "Potion of Armor Buff"
+description = "Provides increased melee and bullet resistance (30s+diff)."
+
+[buffs.DoubleDamage]
+name = "Potion of Damage Actual Buff"
+description = "Provides doubled damage the player deals (the actual damage buff) (120s)."
+# - Crystals -
+[buffs.Hellraid_B_Damage_DB_Stamina]
+name = "Red Crystal Buff"
+description = "Provides doubled damage the player deals, decreases the stamina regeneration factor, increases saturation x2 (120s)."
+[buffs.Hellraid_B_Speed_DB_Damage]
+name = "Blue Crystal Buff"
+description = "Provides increased player speed, halves the damage the player deals, increases saturation x2 (120s)."
+[buffs.Hellraid_B_HealthRegen_DB_Stamina]
+name = "Green Crystal Buff"
+description = "Provides increased player regeneration factor, decreases stamina regeneration factor, increases saturation x2 (120s)."
+[buffs.Hellraid_B_CritStamina_DB_Speed]
+name = "Yellow Crystal Buff"
+description = "Provides increased player speed, halves the damage the player deals, increases saturation x2 (120s)."
+[buffs.Hellraid_B_DDReduction_DB_NoHealthRegen]
+name = "White Crystal Buff"
+description = "Provides doubled damage the player deals and x0.75 damage reduction, disables the player regeneration, increases saturation x2 (120s)."
+# - Unknown usage -
+[buffs.Hellraid_HalfDamage]
+name = "Half Damage Buff"
+description = "Provides halved damage the player deals (120s)."
+[buffs.Hellraid_DoubleDamage]
+name = "Double Damage Buff"
+description = "Provides doubled damage the player deals (120s)."
+[buffs.Hellraid_TripleDamage]
+name = "Triple Damage Buff"
+description = "Provides tripled damage the player deals (120s)."
+[buffs.DarkknightDebuff]
+name = "Darkknight Debuff"
+description = "Halves the movement speed, decreases game saturation (7.2s)."
+# --- Hidden effects ---
 [buffs.FoodSmall]
 name = "Small Food"
 description = "Gives 5 health when given."
