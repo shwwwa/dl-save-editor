@@ -14,8 +14,6 @@ name = "Backpacker"
 [buffs.IncreaseMoveSpeedInc]
 name = "Kuai Stacks Buff"
 description = "Increases player speed with each stack (10s/x10)."
-[buffs.Cloak]
-name = "Cloak Potion Buff"
 [buffs.InfiniteFitnesAndSpeedIncreaseLvl1]
 name = "Speed Booster Buff"
 [buffs.InfiniteFitnesAndSpeedIncreaseLvl2]
@@ -49,22 +47,41 @@ name = "Stamina Booster Buff (hard)"
 [buffs.InfiniteStaminaLvl2Hard]
 name = "Stamina Booster Extended Buff (hard)"
 
+[buffs.Mixture_WQ_Invert]
+name = "Dahlia's Shroom Potion Buff"
+description = "Inverts the controls (30s)."
+[buffs.Mixture_WQ_SloMo]
+name = "Dahlia's Liver Potion Buff"
+description = "Slows down the player (30s)."
+[buffs.Mixture_WQ_Rot]
+name = "Dahlia's Kidney Potion Buff"
+description = "Turns the camera 180 (30s)."
+[buffs.Cloak]
+name = "Cloak Potion Buff"
+description = "Zombies ignore player for 30s"
+
 [buffs.Drunk]
 name = "Drunk Effect"
 description = "You are drunk. Literally."
+
+# - Unknown Usage -
+[buffs.Strength]
+name = "Strength"
+description = "Doubles damage and force dealt by player (90s)."
+
 # -- Event Buffs --
 [buffs.Halloween1]
 name = "Pumpkin Buff (Halloween1)"
 description = "Provides increased player speed and pounces the screen for 2s (75s)."
 [buffs.Halloween2]
 name = "Pumpkin Buff (Halloween2)"
-description = "Reverts controls and messes up the screen for 2s (15s)."
+description = "Reverts controls (15s)."
 [buffs.Halloween3]
 name = "Pumpkin Buff (Halloween3)"
 description = "Doubles damage the player deals and gives night vision for 2s (75s)."
 [buffs.Halloween4]
 name = "Pumpkin Buff (Halloween4)"
-description = "You now are drunk. And knocked-out... (15s+5s)."
+description = "You are drunk. And knocked-out... (15s+5s)."
 [buffs.Halloween5]
 name = "Pumpkin Buff (Halloween5)"
 description = "Decreases stamina consumption and gives gre-like effect for 2s (75s)."
@@ -74,6 +91,18 @@ description = "Turns the screen 180 and messes up the screen for 2s (15s)."
 [buffs.Halloween7]
 name = "Pumpkin Buff (Halloween7)"
 description = "Doubles the damage, increases player's speed, decreases stamina consumption, gives night vision (150s)."
+[buffs.Christmas1_Resistance]
+name = "Gingerbread Man Buff (Christmas1_Resistance)"
+description = "Damage reduction x0.95 (20s)."
+[buffs.Christmas3_NightVision]
+name = "Candy Fruits Buff (Christmas3_NightVision)"
+description = "Provides night vision and increases night damage x1.25 (20s)."
+[buffs.Christmas5_Stamina]
+name = "Christmas Candy Buff (Christmas5_Stamina)"
+description = "Increases stamina regeneration factor (20s)."
+[buffs.Christmas8_Speed]
+name = "Christmas Cracker Buff (Christmas8_Speed)"
+description = "Provides unlimited stamina and increases player speed (20s)."
 [buffs.Eggnog]
 name = "Eggnog Buff"
 description = "Provides infinite agility/power stamina, damage reduction x0.8, increases player speed, adds 1% of health and drunk status, increases saturation and adds blur motion (120s)."
@@ -137,6 +166,9 @@ description = "Gives 15 health when given."
 [buffs.HealingWater]
 name = "Healing Water"
 description = "Gives 10% of max health when given."
+[buffs.DamageStrong]
+name = "Strong Damage"
+description = "Removes 80 health when given."
 
 [buffs.Ghul]
 name = "Night Hunter Booster Resolver"
@@ -165,5 +197,22 @@ description = "Gives stamina booster effects when given."
 [buffs.InfiniteStaminaHard]
 name = "Stamina Booster Resolver (hard)"
 description = "Gives stamina booster effects when given."
-# -- Event Buffs --
-# -- Hellraid Buffs --
+# - Unknown Usage -
+[buffs.MedKitWeak]
+name = "MedKitWeak"
+description = "Gives 25% of max health x MedKitEffectivenessMul when given."
+[buffs.MedKitNormal]
+name = "MedKitNormal"
+description = "Gives 50% of max health x MedKitEffectivenessMul when given."
+[buffs.MedKitStrong]
+name = "MedKitStrong"
+description = "Gives 100 health x MedKitEffectivenessMul when given."
+[buffs.MedKitPremium]
+name = "MedKitPremium"
+description = "Gives 150 health x MedKitEffectivenessMul when given."
+[buffs.StaminaBoosterNormal]
+name = "StaminaBoosterNormal"
+description = "Decreases stamina consumption when given."
+[buffs.InfectionSuppressantMedium]
+name = "InfectionSuppressantMedium"
+description = "Gives infection suppression???"
