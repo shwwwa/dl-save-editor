@@ -10,22 +10,28 @@ name = "Kick Stun"
 [buffs.BackpackUpgrade2_skill]
 name = "Backpacker"
 
-# --- Timed buffs as of 1.47 ---
+# --- Timed buffs as of 1.47v ---
 [buffs.IncreaseMoveSpeedInc]
 name = "Kuai Stacks Buff"
 description = "Increases player speed with each stack (10s/x10)."
 [buffs.InfiniteFitnesAndSpeedIncreaseLvl1]
 name = "Speed Booster Buff"
+description = "Increases player movement (45s)."
 [buffs.InfiniteFitnesAndSpeedIncreaseLvl2]
 name = "Speed Booster Extended Buff"
+description = "Increases player movement (90s)."
 [buffs.InfiniteFitnesAndSpeedIncreaseLvl1Hard]
 name = "Speed Booster Buff (hard)"
+description = "Increases player movement (20s)."
 [buffs.InfiniteFitnesAndSpeedIncreaseLvl2Hard]
 name = "Speed Booster Extended Buff (hard)"
+description = "Increases player movement (30s)."
 [buffs.InfiniteFitnesAndSpeedIncreaseLvl1Btz]
 name = "Speed Booster Buff (btz)"
+description = "Provides a slightly increased movement speed to the player. (45s)."
 [buffs.InfiniteFitnesAndSpeedIncreaseLvl2Btz]
 name = "Speed Booster Extended Buff (btz)"
+description = "Provides a slightly increased movement speed to the player. (90s)."
 [buffs.NightVisionAndNightDamageBoostLvl1]
 name = "Night Vision Booster Buff"
 description = "Provides night vision and increases night damage x1.25 (45s)."
@@ -58,7 +64,7 @@ name = "Dahlia's Kidney Potion Buff"
 description = "Turns the camera 180 (30s)."
 [buffs.Cloak]
 name = "Cloak Potion Buff"
-description = "Zombies ignore player for 30s"
+description = "Zombies ignore player for 30s."
 
 [buffs.Drunk]
 name = "Drunk Effect"
