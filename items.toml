@@ -11,12 +11,12 @@ description = """Test item made by developers to test grenades. Look like firecr
 [items.AAA_TEST_CONFUSION]
 id = -1
 name = "AAA_TEST_CONFUSION"
-description = """Test item (b.bat) made by developers to test confusion attacks."""
+description = """Test item made by developers to test confusion attacks."""
 
 [items.AAA_TEST_PHYSICS_DAMAGE]
 id = -1
 name = "AAA_TEST_PHYSICS_DAMAGE"
-description = """Test item (b.bat) made by developers to test confusion attacks."""
+description = """Test item made by developers to test confusion attacks."""
 
 [items.AAA_Melee_ThrowingStar]
 id = -1
@@ -31,12 +31,12 @@ description = """Test item made by developers to test hooks. Not gettable by dev
 [items.AA_Test_OxygenCylinder]
 id = -1
 name = "Redundant Air System (AA_Test_OxygenCylinder)"
-description = """Test item made by developers to test oxygen tanks - cut from the game."""
+description = """Test item made by developers to test oxygen tanks."""
 
 [items.AA_Test_SprayCan]
 id = -1
 name = "Redundant Air System (AA_Test_SprayCan)"
-description = """Test item made by developers to test oxygen tanks - cut from the game."""
+description = """Test item made by developers to test oxygen tanks."""
 
 [items.AAA_Firearm_M9Gen]
 id = -1
@@ -713,86 +713,6 @@ id = -1
 name = "Rais Elite T-shirt"
 description = """CHANGE_ME"""
 
-[items.Collectable_VoiceMail_01]
-id = -1
-name = "Voice Mail #1"
-description = """Josef, this is your father! I hope and pray you are well and hearing this. I made it to my uncle’s old flat and barricaded myself in. Come here and knock on the gate -- as many knocks as Yonka’s age, so I know it’s you. I’ve got supplies and everything! Please hurry!"""
-
-[items.Collectable_VoiceMail_02]
-id = -1
-name = "Voice Mail #2"
-description = """Isa... Isa, I failed. I failed you again. I couldn’t help our kids. There were too many of them, and I froze, and then it was too late. Forgive me, Isa. I can’t go on like this anymore. We’ll meet again soon."""
-
-[items.Collectable_VoiceMail_03]
-id = -1
-name = "Voice Mail #3"
-description = """Farid? Farid, we’re organizing a militia! \r\nAll men between 14 and 60 are to show up on the square in front of Tarrik’s shop. We’ll meet every day at 9 a.m.! We need to defend ourselves. You have to be there!"""
-
-[items.Collectable_VoiceMail_04]
-id = -1
-name = "Voice Mail #4"
-description = """Hey--Dad? It’s me. I want to tell you something. Something I’ve always been afraid to. But it doesn’t matter now. Dad, you are the worst man I have ever known. You treated me and Mom like fucking punching bags. Did that make you feel big? Powerful? Well, you’re a worthless piece of shit. I hope you die alone, asshole."""
-
-[items.Collectable_VoiceMail_05]
-id = -1
-name = "Voice Mail #5"
-description = """[TRANSLATION:] Listen! This is important! Do not go through the gas station! There’s a big group of bandits there. They’re heavily armed, and if they don’t shoot you on sight, they demand either food or women in exchange for gas. Stay away!"""
-
-[items.Collectable_VoiceMail_06]
-id = -1
-name = "Voice Mail #6"
-description = """Mama, they don’t want to let us out! I’m scared. The radio says it’ll be fine, but I don’t believe them. Mama, please, get me out of here! The little one keeps crying. I’m so stressed, my milk has gone dry, and I have to feed him the artificial stuff, but I’m running out of that, too. Mama, get me out of here!"""
-
-[items.Collectable_VoiceMail_07]
-id = -1
-name = "Voice Mail #7"
-description = """[TRANSLATION:] My beloved daughter. I know you hate me. I know you think I’m the world’s worst mother. Now… Now that I’m dying, I want you to know the truth. I did not consent to you donating bone marrow for Hakkan because…because you are not his daughter. It would not have matched. Uncle Adrian is your father. Seek him out, he will explain everything."""
-
-[items.Collectable_VoiceMail_08]
-id = -1
-name = "Voice Mail #8"
-description = """[TRANSLATION:] Asuka, you need to flee. Warn everyone you deem important and trustworthy. Do not endanger yourself! I love you!"""
-
-[items.Collectable_VoiceMail_09]
-id = -1
-name = "Voice Mail #9"
-description = """This is my last will and testament. I, Barruk Osaman, hereby declare that upon my death, I transfer all of my material assets to my wife, Janissa. My children are entitled to nothing! I declare that I made this will voluntarily and that I am of sound mind."""
-
-[items.Collectable_VoiceMail_10]
-id = -1
-name = "Voice Mail #10"
-description = """My beloved, I am recording this while you’re asleep. I’m setting out to find us a better hideout and some food. I might not come back. If that is the case, escape north, to the old districts. Seek refuge there. Don’t wait for me more than 48 hours. I’ll do what I can to return to you. I love you."""
-
-[items.Collectable_VoiceMail_11]
-id = -1
-name = "Voice Mail #11"
-description = """[TRANSLATION:] They say you can always fix your mistakes. I really wanted to make up for what I did, but…damn, why did I wait so long? Now there’s no time left… Tom, I love you. I was an idiot. Please say you’ll forgive me?"""
-
-[items.Collectable_VoiceMail_12]
-id = -1
-name = "Voice Mail #12"
-description = """What words from a poet, in a city imprisoned\r\nwhere the human mind is dead, by hunger enslaved,\r\nwhere one man is a like a wolf to another\r\nand all the sides\r\nclosed, with a wall surrounded\r\na nightmare…"""
-
-[items.Collectable_VoiceMail_13]
-id = -1
-name = "Voice Mail #13"
-description = """Hello, Fatma--it’s Orhan. I’ve gone downtown, and I don’t know when I’ll be back. I have a score to settle. I’ve waited for an opportunity for almost three years. What’s happening is very bad but perhaps it is also a gift from fate. Either I will do it now or never. Someone has to pay for their sins."""
-
-[items.Collectable_VoiceMail_14]
-id = -1
-name = "Voice Mail #14"
-description = """Lieutenant? We’ve detained a man named Ali Atalay. He’s been keeping an infected family member, one Yen Atalay, in his house, chained up. Ali was feeding the infected with raw meat of unknown origin. He did not want to divulge any information, and was generally very uncooperative. We put down the infected, and executed Ali on the spot, per your directives."""
-
-[items.Collectable_VoiceMail_15]
-id = -1
-name = "Voice Mail #15"
-description = """[TRANSLATION:] Kornel? Czesiu found some people who can help us get to the other side of the wall--a couple of crazy Americans named Jolley and Brown. We’re waiting for you. The whole shift – Głova, Binki, Pyza. All of us! You know where. Get a move on, man, we’re getting the fuck out of here!"""
-
-[items.Collectable_VoiceMail_16]
-id = -1
-name = "Voice Mail #16"
-description = """[spoken during sexual intercourse] Farid? Can you…can you hear me? This is…your wife. I…I HATE you. I’ve hated you…for years. I’m with…Adnan…and he and I both wanted you to…hear us. [The panting gets louder, becomes screams of pleasure, and the call hangs up]"""
-
 [items.Collectable_Wand_Unlocker]
 id = -1
 name = "Wand Mastery"
@@ -977,10 +897,7 @@ description = """Poisonous Algae"""
 [items.Craft_PowerCable]
 id = -1
 name = "Power Cable"
-description = """Power Cable
-When you need to connect this with that - they're priceless. Used mostly for Electric blueprints, but that's not all they can do…
-
-CONFLICT: both _D and _SD were present"""
+description = """When you need to connect this with that - they're priceless. Used mostly for Electric blueprints, but that's not all they can do…"""
 
 [items.Craft_PrimeTissue]
 id = -1
@@ -1045,92 +962,92 @@ description = """Underwater plant valued highly by local herbalists. Can be used
 [items.Craft_Upgrade_Bal]
 id = -1
 name = "Assassin"
-description = """Improves Handling (lvl. 1) of your melee weapon.\r\n Select a weapon in the Inventory and press %IF_KEYBOARD([F6]|&[LT]&) to use the Upgrade."""
+description = """Improves Handling (lvl. 1) of your melee weapon."""
 
 [items.Craft_Upgrade_BalL2]
 id = -1
 name = "Fencer"
-description = """Improves Handling (lvl. 2) of your melee weapon. \r\n Select a weapon in the Inventory and press %IF_KEYBOARD([F6]|&[LT]&) to use the Upgrade."""
+description = """Improves Handling (lvl. 2) of your melee weapon."""
 
 [items.Craft_Upgrade_BalL2Dam]
 id = -1
 name = "Duelist"
-description = """Improves both Damage (lvl. 1) and Handling (lvl. 2) of your melee weapon.\r\n Select a weapon in the Inventory and press %IF_KEYBOARD([F6]|&[LT]&) to use the Upgrade."""
+description = """Improves both Damage (lvl. 1) and Handling (lvl. 2) of your melee weapon."""
 
 [items.Craft_Upgrade_BalL2Dur]
 id = -1
 name = "Templar"
-description = """Improves both Durability (lvl. 1) and Handling (lvl. 2) of your melee weapon.\r\n Select a weapon in the Inventory and press %IF_KEYBOARD([F6]|&[LT]&) to use the Upgrade."""
+description = """Improves both Durability (lvl. 1) and Handling (lvl. 2) of your melee weapon."""
 
 [items.Craft_Upgrade_Dam]
 id = -1
 name = "Enforcer"
-description = """Improves Damage (lvl. 1) of your melee weapon.\r\n Select a weapon in the Inventory and press %IF_KEYBOARD([F6]|&[LT]&) to use the Upgrade."""
+description = """Improves Damage (lvl. 1) of your melee weapon."""
 
 [items.Craft_Upgrade_DamBal]
 id = -1
 name = "Pit Fighter"
-description = """Improves both Damage (lvl. 1) and Handling (lvl. 1) of your melee weapon.\r\n Select a weapon in the Inventory and press %IF_KEYBOARD([F6]|&[LT]&) to use the Upgrade."""
+description = """Improves both Damage (lvl. 1) and Handling (lvl. 1) of your melee weapon."""
 
 [items.Craft_Upgrade_DamDur]
 id = -1
 name = "Berserker"
-description = """Improves both Damage (lvl. 1) and Durability (lvl. 1) of your melee weapon.\r\n Select a weapon in the Inventory and press %IF_KEYBOARD([F6]|&[LT]&) to use the Upgrade."""
+description = """Improves both Damage (lvl. 1) and Durability (lvl. 1) of your melee weapon."""
 
 [items.Craft_Upgrade_DamDurBal]
 id = -1
 name = "Champion"
-description = """Improves all of your weapon statistics (lvl. 1).\r\n Select a weapon in the Inventory and press %IF_KEYBOARD([F6]|&[LT]&) to use the Upgrade."""
+description = """Improves all of your weapon statistics (lvl. 1)."""
 
 [items.Craft_Upgrade_DamL2]
 id = -1
 name = "Gladiator"
-description = """Improves Damage (lvl. 2) of your melee weapon.\r\n Select a weapon in the Inventory and press %IF_KEYBOARD([F6]|&[LT]&) to use the Upgrade."""
+description = """Improves Damage (lvl. 2) of your melee weapon."""
 
 [items.Craft_Upgrade_DamL2Bal]
 id = -1
 name = "Bruiser"
-description = """Improves both Damage (lvl. 2) and Handling (lvl. 1) of your melee weapon.\r\n Select a weapon in the Inventory and press %IF_KEYBOARD([F6]|&[LT]&) to use the Upgrade."""
+description = """Improves both Damage (lvl. 2) and Handling (lvl. 1) of your melee weapon."""
 
 [items.Craft_Upgrade_DamL2BalL2]
 id = -1
 name = "Brawler"
-description = """Improves both Damage (lvl. 2) and Handling (lvl. 2) of your melee weapon.\r\n Select a weapon in the Inventory and press %IF_KEYBOARD([F6]|&[LT]&) to use the Upgrade."""
+description = """Improves both Damage (lvl. 2) and Handling (lvl. 2) of your melee weapon."""
 
 [items.Craft_Upgrade_DamL2Dur]
 id = -1
 name = "Brute"
-description = """Improves both Damage (lvl. 2) and Durability (lvl. 1) of your melee weapon.\r\n Select a weapon in the Inventory and press %IF_KEYBOARD([F6]|&[LT]&) to use the Upgrade."""
+description = """Improves both Damage (lvl. 2) and Durability (lvl. 1) of your melee weapon."""
 
 [items.Craft_Upgrade_DamL2DurL2]
 id = -1
 name = "Barbarian"
-description = """Improves both Damage (lvl. 2) and Durability (lvl. 2) of your melee weapon.\r\n Select a weapon in the Inventory and press %IF_KEYBOARD([F6]|&[LT]&) to use the Upgrade."""
+description = """Improves both Damage (lvl. 2) and Durability (lvl. 2) of your melee weapon."""
 
 [items.Craft_Upgrade_DamL2DurL2BalL2]
 id = -1
 name = "King"
-description = """Improves all of your weapon statistics (lvl. 2).\r\n Select a weapon in the Inventory and press %IF_KEYBOARD([F6]|&[LT]&) to use the Upgrade."""
+description = """Improves all of your weapon statistics (lvl. 2)."""
 
 [items.Craft_Upgrade_DamL2DurL2BalL2_Clicker]
 id = -1
 name = "Clicker"
-description = """Improves all of your weapon statistics (lvl. 2).\r\n Select a weapon in the Inventory and press %IF_KEYBOARD([F6]|&[LT]&) to use the Upgrade."""
+description = """Improves all of your weapon statistics (lvl. 2)."""
 
 [items.Craft_Upgrade_Dur]
 id = -1
 name = "Juggernaut"
-description = """Improves Durability (lvl. 1) of your melee weapon.\r\n Select a weapon in the Inventory and press %IF_KEYBOARD([F6]|&[LT]&) to use the Upgrade."""
+description = """Improves Durability (lvl. 1) of your melee weapon."""
 
 [items.Craft_Upgrade_DurBal]
 id = -1
 name = "Crusader"
-description = """Improves both Durability (lvl. 1) and Handling (lvl. 1) of your melee weapon.\r\n Select a weapon in the Inventory and press %IF_KEYBOARD([F6]|&[LT]&) to use the Upgrade."""
+description = """Improves both Durability (lvl. 1) and Handling (lvl. 1) of your melee weapon."""
 
 [items.Craft_Upgrade_DurL2]
 id = -1
 name = "Titan"
-description = """Improves Durability (lvl. 2) of your melee weapon.\r\n Select a weapon in the Inventory and press %IF_KEYBOARD([F6]|&[LT]&) to use the Upgrade."""
+description = """Improves Durability (lvl. 2) of your melee weapon."""
 
 [items.Craft_Upgrade_DurL2Bal]
 id = -1
@@ -1140,12 +1057,12 @@ description = """Improves both Durability (lvl. 2) and Handling (lvl. 1) of your
 [items.Craft_Upgrade_DurL2BalL2]
 id = -1
 name = "Paladin"
-description = """Improves both Durability (lvl. 2) and Handling (lvl. 2) of your melee weapon.\r\n Select a weapon in the Inventory and press %IF_KEYBOARD([F6]|&[LT]&) to use the Upgrade."""
+description = """Improves both Durability (lvl. 2) and Handling (lvl. 2) of your melee weapon."""
 
 [items.Craft_Upgrade_DurL2Dam]
 id = -1
 name = "Mercenary"
-description = """Improves both Damage (lvl. 1) and Durability (lvl. 2) of your melee weapon.\r\n Select a weapon in the Inventory and press %IF_KEYBOARD([F6]|&[LT]&) to use the Upgrade."""
+description = """Improves both Damage (lvl. 1) and Durability (lvl. 2) of your melee weapon."""
 
 [items.Craft_VenomGland]
 id = -1
@@ -1305,7 +1222,7 @@ description = """Wire up a shorter blade and watch those infected bastards wrigg
 [items.Craftplan_BadHangover]
 id = -1
 name = "Bad Hangover"
-description = """Nothing says "Die, you son of a bitch" like massive blunt force trauma. Split open an artery and watch the fun!"""
+description = """Nothing says \"Die, you son of a bitch\" like massive blunt force trauma. Split open an artery and watch the fun!"""
 
 [items.Craftplan_Barbershop]
 id = -1
@@ -1341,17 +1258,13 @@ description = """Your enemies probably won't die laughing when you tickle them w
 id = -1
 name = "Fastball Special"
 description = """Any baseball fans out there? Ever felt like knocking a zombie over the back wall? Well, step right up to the plate!
-Adds impact to any melee weapon.
-
-CONFLICT: both _D and _SD were present"""
+Adds impact to any melee weapon."""
 
 [items.Craftplan_BleedMelee]
 id = -1
 name = "Industrial-Grade Leech"
 description = """Want to make your enemies bleed out? Of course you do! Find out how by following these simple steps!
-Adds bleeding to any melee weapon.
-
-CONFLICT: both _D and _SD were present"""
+Adds bleeding to any melee weapon."""
 
 [items.Craftplan_Bomb]
 id = -1
@@ -1361,7 +1274,7 @@ description = """You know that guy who lost his fingers playing with fireworks? 
 [items.Craftplan_BombFireCrackers]
 id = -1
 name = "Exploding Trap Bombs"
-description = """A more elegant way of saying, "LOOK! WHAT'S THAT OVER THERE??" (If by "elegant" you mean "concussive".)"""
+description = """A more elegant way of saying, \"LOOK! WHAT'S THAT OVER THERE??\" (If by \"elegant\" you mean \"concussive\".)"""
 
 [items.Craftplan_Bow_Savvy]
 id = -1
@@ -1387,9 +1300,7 @@ description = """Made of real silver, these bullets will obliterate any monster 
 id = -1
 name = "Standard-Issue Hellfire"
 description = """When zombies burn, they smell like spoiled barbecue. This will make that your favorite scent!
-Adds bleeding to any melee weapon.
-
-CONFLICT: both _D and _SD were present"""
+Adds bleeding to any melee weapon."""
 
 [items.Craftplan_BurningShuriken]
 id = -1
@@ -1409,7 +1320,7 @@ description = """Ever wanted to hit a zombie so hard with a hammer that all its 
 [items.Craftplan_Cloak_Bomber]
 id = -1
 name = "Dahlia's Kidney Potion"
-description = """Kidney Stew". Ugh. It's worth a try, but don't expect Dahlia to open up a fine dining restaurant anytime soon."""
+description = """Kidney Stew. Ugh. It's worth a try, but don't expect Dahlia to open up a fine dining restaurant anytime soon."""
 
 [items.Craftplan_Cloak_Goon]
 id = -1
@@ -2028,7 +1939,7 @@ description = """Just light and throw! No muss, no fuss! (NOT to be confused wit
 [items.Craftplan_NailBomb]
 id = -1
 name = "Shrapnel Grenades"
-description = """If you use this, you have to promise not to scream "NAILED 'EM!" after it goes off."""
+description = """If you use this, you have to promise not to scream \"NAILED 'EM!\" after it goes off."""
 
 [items.Craftplan_NailsFireCrackers]
 id = -1
@@ -2063,20 +1974,18 @@ description = """Talk about the gift that keeps on giving! Poison delivered with
 [items.Craftplan_PoisonFireCrackers]
 id = -1
 name = "Toxic Trap Bombs"
-description = """This adds "Step 2" to the firecracker distraction technique. ("Step 2" is "poison those undead fuckers.")"""
+description = """This adds \"Step 2\" to the firecracker distraction technique. ("Step 2" is "poison those undead fuckers.")"""
 
 [items.Craftplan_PoisonMelee]
 id = -1
 name = "All-Purpose Toxic Striker"
 description = """Just think of this as a big ol' needle full of poison that you strap onto your weapon. … 'Cause that's pretty much what it is.
-Adds toxic to any melee weapon.
-
-CONFLICT: both _D and _SD were present"""
+Adds toxic to any melee weapon."""
 
 [items.Craftplan_PoisonPen]
 id = -1
 name = "Poison Pen"
-description = """You know the saying, "The pen is mightier than the sword?" Well, this'll make your bludgeon even mightier than the pen."""
+description = """You know the saying, \"The pen is mightier than the sword?\" Well, this'll make your bludgeon even mightier than the pen."""
 
 [items.Craftplan_PoisonStrapon]
 id = -1
@@ -2091,7 +2000,7 @@ description = """Caught a Bolter? Good for you! Now you can create the most toxi
 [items.Craftplan_PuffPuffPass]
 id = -1
 name = "Puff Puff Pass"
-description = """Nothing laid-back about this design. … Maybe we should call it "Puff Puff Pass CRUNCH"."""
+description = """Nothing laid-back about this design. … Maybe we should call it \"Puff Puff Pass CRUNCH\"."""
 
 [items.Craftplan_PukeNNuke]
 id = -1
@@ -5538,7 +5447,7 @@ description = """Herbal booster which increases your resistance to melee and bul
 [items.ProShield_Item]
 id = -1
 name = "Shield"
-description = """CHANGE_ME"""
+description = """"""
 
 [items.QuestItemGroup]
 id = -1

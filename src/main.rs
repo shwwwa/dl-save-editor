@@ -1,9 +1,11 @@
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
 
 pub mod buff;
+pub mod item;
 pub mod save;
 
 use crate::buff::BuffTranslations;
+use crate::item::ItemTranslations;
 use crate::save::Save;
 use eframe::egui;
 use std::{fs::File, io::BufReader};
@@ -18,6 +20,7 @@ fn main() -> eframe::Result {
 
     let save_file_path = "unknown.json";
     let buff_translations_path = "buffs.toml";
+    let item_translations_path = "items.toml";
     //let content = std::fs::read_to_string(file_path).unwrap();
     //println!("content: {content}");
 
@@ -37,7 +40,15 @@ fn main() -> eframe::Result {
     let buff_translations = match buff::BuffTranslations::load(buff_translations_path) {
         Ok(buff_translations) => buff_translations,
         Err(err) => {
-            eprintln!("Couldn't open the file with translations: {err}");
+            eprintln!("Couldn't open the file with buff translations: {err}");
+            std::process::exit(2);
+        }
+    };
+
+    let item_translations = match item::ItemTranslations::load(item_translations_path) {
+        Ok(item_translations) => item_translations,
+        Err(err) => {
+            eprintln!("Couldn't open the file with item translations: {err}");
             std::process::exit(2);
         }
     };
@@ -52,6 +63,7 @@ fn main() -> eframe::Result {
                 show_about: false,
                 save,
                 buff_translations,
+                item_translations,
                 settings: AppSettings::default(),
             }))
         }),
@@ -81,6 +93,7 @@ struct MyApp {
     show_about: bool,
     save: Save,
     buff_translations: BuffTranslations,
+    item_translations: ItemTranslations,
     settings: AppSettings,
 }
 
@@ -108,8 +121,20 @@ impl MyApp {
     fn show_player_stats(&self, ui: &mut egui::Ui) {
         ui.group(|ui| {
             ui.heading("Player stats");
-            ui.label(format!("Health: {:.0}/???", self.save.player.health));
-            ui.label(format!("Cash: ${}", self.save.player.inventory.cash));
+            ui.horizontal(|ui| {
+                ui.label("Days elapsed:".to_string());
+                ui.label(
+                    egui::RichText::new(format!("Health: {:.0}/???", self.save.player.health))
+                        .strong(),
+                );
+            });
+            ui.horizontal(|ui| {
+                ui.label("Time of day:".to_string());
+                ui.label(
+                    egui::RichText::new(format!("Cash: ${}", self.save.player.inventory.cash))
+                        .strong(),
+                );
+            });
         });
     }
 
@@ -202,7 +227,9 @@ impl MyApp {
                             .strong(),
                     );
 
-                    ui.label(egui::RichText::new(&item.name).strong());
+                    ui.label(
+                        egui::RichText::new(self.item_translations.get_name(&item.name)).strong(),
+                    );
                     if item.quantity != 1 {
                         ui.label(format!("x{}", item.quantity));
                     }
@@ -336,6 +363,16 @@ impl eframe::App for MyApp {
                     if ui.button("Save").clicked() {
                         ui.close();
                     }
+
+                    ui.menu_button("Export", |ui| {
+                        if ui.button("Export here").clicked() {
+                            ui.close();
+                        }
+
+                        if ui.button("Export as..").clicked() {
+                            ui.close();
+                        }
+                    });
 
                     ui.separator();
 
