@@ -128,10 +128,11 @@ impl MyApp {
                 );
             });
             ui.horizontal(|ui| {
-                ui.label("Cash: $".to_string());
+                ui.label("Cash:".to_string());
                 ui.label(
                     egui::RichText::new(format!("{}", self.save.player.inventory.cash)).strong(),
                 );
+                ui.label("$".to_string());
             });
         });
     }
@@ -162,12 +163,10 @@ impl MyApp {
                     );
 
                     if buff.stacks > 1 {
-                        ui.add_space(8.0);
                         ui.label(format!("x{}", buff.stacks));
                     }
 
                     if buff.duration > 0. {
-                        ui.add_space(4.0);
                         ui.label(format!("({:.2}s)", buff.duration));
                     }
                 });
@@ -211,9 +210,8 @@ impl MyApp {
             ui.heading("Weapons");
             let slots = &self.save.player.inventory.quick_slots;
 
-            if slots.is_empty() {
-                ui.label(egui::RichText::new("empty slot").italics().weak());
-                return;
+            if slots.len() > 4 {
+                eprintln!("WARNING: found more than 4 quick slots on save file.. slots ignored");
             }
 
             for (i, item) in slots.iter().enumerate() {
@@ -228,9 +226,23 @@ impl MyApp {
                     ui.label(
                         egui::RichText::new(self.item_translations.get_name(&item.name)).strong(),
                     );
-                    if item.quantity != 1 {
+
+                    /* -1 is used when item was given via dev tools in some cases */
+                    if item.quantity != 1 && item.quantity != -1 {
                         ui.label(format!("x{}", item.quantity));
                     }
+                });
+            }
+
+            for i in slots.len()..4 {
+                ui.horizontal(|ui| {
+                    ui.label(
+                        egui::RichText::new(format!("{:2}", i + 1))
+                            .monospace()
+                            .strong(),
+                    );
+
+                    ui.label(egui::RichText::new("(empty slot)").italics());
                 });
             }
         });
@@ -240,12 +252,10 @@ impl MyApp {
     fn show_equipment_slots(&self, ui: &mut egui::Ui) {
         ui.group(|ui| {
             ui.heading("Equipment");
-
             let slots = &self.save.player.inventory.equipment_slots;
 
-            if slots.is_empty() {
-                ui.label(egui::RichText::new("empty slot").italics().weak());
-                return;
+            if slots.len() > 4 {
+                eprintln!("WARNING: found more than 4 quick slots on save file.. slots ignored");
             }
 
             for (i, item) in slots.iter().enumerate() {
@@ -260,9 +270,23 @@ impl MyApp {
                     ui.label(
                         egui::RichText::new(self.item_translations.get_name(&item.name)).strong(),
                     );
-                    if item.quantity != 1 {
+
+                    /* -1 is used when item was given via dev tools in some cases */
+                    if item.quantity != 1 && item.quantity != -1 {
                         ui.label(format!("x{}", item.quantity));
                     }
+                });
+            }
+
+            for i in slots.len()..4 {
+                ui.horizontal(|ui| {
+                    ui.label(
+                        egui::RichText::new(format!("{:2}", i + 1))
+                            .monospace()
+                            .strong(),
+                    );
+
+                    ui.label(egui::RichText::new("(empty slot)").italics());
                 });
             }
         });

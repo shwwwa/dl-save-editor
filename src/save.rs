@@ -146,7 +146,7 @@ impl FromStr for Rarity {
 
 impl Rarity {
     #[allow(dead_code)]
-    fn to_string(&self) -> String {
+    pub fn to_string(&self) -> String {
         match self {
             Rarity::White => "white".to_string(),
             Rarity::Green => "green".to_string(),
@@ -157,7 +157,7 @@ impl Rarity {
         }
     }
 
-    fn to_color(&self) -> Color32 {
+    pub fn to_color(&self) -> Color32 {
         match self {
             Rarity::White => Color32::WHITE,
             Rarity::Green => Color32::GREEN,
