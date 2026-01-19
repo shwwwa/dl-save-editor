@@ -420,9 +420,7 @@ impl eframe::App for MyApp {
         egui::Window::new("About Save Viewer")
             .open(&mut self.show_about)
             .resizable(false)
-            .title_bar(true)
             .collapsible(false)
-            .anchor(egui::Align2::CENTER_CENTER, [0.0, 0.0])
             .show(ctx, |ui| {
                 ui.vertical_centered(|ui| {
                     ui.heading("Dying Light Save Viewer");
