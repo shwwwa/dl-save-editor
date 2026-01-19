@@ -122,17 +122,15 @@ impl MyApp {
         ui.group(|ui| {
             ui.heading("Player stats");
             ui.horizontal(|ui| {
-                ui.label("Days elapsed:".to_string());
+                ui.label("Health:".to_string());
                 ui.label(
-                    egui::RichText::new(format!("Health: {:.0}/???", self.save.player.health))
-                        .strong(),
+                    egui::RichText::new(format!("{:.0}/???", self.save.player.health)).strong(),
                 );
             });
             ui.horizontal(|ui| {
-                ui.label("Time of day:".to_string());
+                ui.label("Cash: $".to_string());
                 ui.label(
-                    egui::RichText::new(format!("Cash: ${}", self.save.player.inventory.cash))
-                        .strong(),
+                    egui::RichText::new(format!("{}", self.save.player.inventory.cash)).strong(),
                 );
             });
         });
@@ -259,7 +257,9 @@ impl MyApp {
                             .strong(),
                     );
 
-                    ui.label(egui::RichText::new(&item.name).strong());
+                    ui.label(
+                        egui::RichText::new(self.item_translations.get_name(&item.name)).strong(),
+                    );
                     if item.quantity != 1 {
                         ui.label(format!("x{}", item.quantity));
                     }
@@ -295,7 +295,9 @@ impl MyApp {
                             .background_color(save::get_color(item))
                             .strong(),
                     );
-                    ui.label(egui::RichText::new(&item.name).strong());
+                    ui.label(
+                        egui::RichText::new(self.item_translations.get_name(&item.name)).strong(),
+                    );
 
                     if item.quantity > 1 {
                         ui.label(format!("x{}", item.quantity));
