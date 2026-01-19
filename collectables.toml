@@ -1,0 +1,79 @@
+[items.Collectable_VoiceMail_01]
+id = -1
+name = "Voice Mail #1"
+description = """Josef, this is your father! I hope and pray you are well and hearing this. I made it to my uncle’s old flat and barricaded myself in. Come here and knock on the gate -- as many knocks as Yonka’s age, so I know it’s you. I’ve got supplies and everything! Please hurry!"""
+
+[items.Collectable_VoiceMail_02]
+id = -1
+name = "Voice Mail #2"
+description = """Isa... Isa, I failed. I failed you again. I couldn’t help our kids. There were too many of them, and I froze, and then it was too late. Forgive me, Isa. I can’t go on like this anymore. We’ll meet again soon."""
+
+[items.Collectable_VoiceMail_03]
+id = -1
+name = "Voice Mail #3"
+description = """Farid? Farid, we’re organizing a militia! \r\nAll men between 14 and 60 are to show up on the square in front of Tarrik’s shop. We’ll meet every day at 9 a.m.! We need to defend ourselves. You have to be there!"""
+
+[items.Collectable_VoiceMail_04]
+id = -1
+name = "Voice Mail #4"
+description = """Hey--Dad? It’s me. I want to tell you something. Something I’ve always been afraid to. But it doesn’t matter now. Dad, you are the worst man I have ever known. You treated me and Mom like fucking punching bags. Did that make you feel big? Powerful? Well, you’re a worthless piece of shit. I hope you die alone, asshole."""
+
+[items.Collectable_VoiceMail_05]
+id = -1
+name = "Voice Mail #5"
+description = """[TRANSLATION:] Listen! This is important! Do not go through the gas station! There’s a big group of bandits there. They’re heavily armed, and if they don’t shoot you on sight, they demand either food or women in exchange for gas. Stay away!"""
+
+[items.Collectable_VoiceMail_06]
+id = -1
+name = "Voice Mail #6"
+description = """Mama, they don’t want to let us out! I’m scared. The radio says it’ll be fine, but I don’t believe them. Mama, please, get me out of here! The little one keeps crying. I’m so stressed, my milk has gone dry, and I have to feed him the artificial stuff, but I’m running out of that, too. Mama, get me out of here!"""
+
+[items.Collectable_VoiceMail_07]
+id = -1
+name = "Voice Mail #7"
+description = """[TRANSLATION:] My beloved daughter. I know you hate me. I know you think I’m the world’s worst mother. Now… Now that I’m dying, I want you to know the truth. I did not consent to you donating bone marrow for Hakkan because…because you are not his daughter. It would not have matched. Uncle Adrian is your father. Seek him out, he will explain everything."""
+
+[items.Collectable_VoiceMail_08]
+id = -1
+name = "Voice Mail #8"
+description = """[TRANSLATION:] Asuka, you need to flee. Warn everyone you deem important and trustworthy. Do not endanger yourself! I love you!"""
+
+[items.Collectable_VoiceMail_09]
+id = -1
+name = "Voice Mail #9"
+description = """This is my last will and testament. I, Barruk Osaman, hereby declare that upon my death, I transfer all of my material assets to my wife, Janissa. My children are entitled to nothing! I declare that I made this will voluntarily and that I am of sound mind."""
+
+[items.Collectable_VoiceMail_10]
+id = -1
+name = "Voice Mail #10"
+description = """My beloved, I am recording this while you’re asleep. I’m setting out to find us a better hideout and some food. I might not come back. If that is the case, escape north, to the old districts. Seek refuge there. Don’t wait for me more than 48 hours. I’ll do what I can to return to you. I love you."""
+
+[items.Collectable_VoiceMail_11]
+id = -1
+name = "Voice Mail #11"
+description = """[TRANSLATION:] They say you can always fix your mistakes. I really wanted to make up for what I did, but…damn, why did I wait so long? Now there’s no time left… Tom, I love you. I was an idiot. Please say you’ll forgive me?"""
+
+[items.Collectable_VoiceMail_12]
+id = -1
+name = "Voice Mail #12"
+description = """What words from a poet, in a city imprisoned\r\nwhere the human mind is dead, by hunger enslaved,\r\nwhere one man is a like a wolf to another\r\nand all the sides\r\nclosed, with a wall surrounded\r\na nightmare…"""
+
+[items.Collectable_VoiceMail_13]
+id = -1
+name = "Voice Mail #13"
+description = """Hello, Fatma--it’s Orhan. I’ve gone downtown, and I don’t know when I’ll be back. I have a score to settle. I’ve waited for an opportunity for almost three years. What’s happening is very bad but perhaps it is also a gift from fate. Either I will do it now or never. Someone has to pay for their sins."""
+
+[items.Collectable_VoiceMail_14]
+id = -1
+name = "Voice Mail #14"
+description = """Lieutenant? We’ve detained a man named Ali Atalay. He’s been keeping an infected family member, one Yen Atalay, in his house, chained up. Ali was feeding the infected with raw meat of unknown origin. He did not want to divulge any information, and was generally very uncooperative. We put down the infected, and executed Ali on the spot, per your directives."""
+
+[items.Collectable_VoiceMail_15]
+id = -1
+name = "Voice Mail #15"
+description = """[TRANSLATION:] Kornel? Czesiu found some people who can help us get to the other side of the wall--a couple of crazy Americans named Jolley and Brown. We’re waiting for you. The whole shift – Głova, Binki, Pyza. All of us! You know where. Get a move on, man, we’re getting the fuck out of here!"""
+
+[items.Collectable_VoiceMail_16]
+id = -1
+name = "Voice Mail #16"
+description = """[spoken during sexual intercourse] Farid? Can you…can you hear me? This is…your wife. I…I HATE you. I’ve hated you…for years. I’m with…Adnan…and he and I both wanted you to…hear us. [The panting gets louder, becomes screams of pleasure, and the call hangs up]"""
