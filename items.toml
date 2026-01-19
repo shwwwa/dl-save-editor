@@ -1562,7 +1562,7 @@ description = """A state-of-the-art weapon for special forces of the future. Its
 
 [items.Craftplan_Firearm_Rifle_Tactical]
 id = -1
-name = "HTU "Guardian" Rifle"
+name = "HTU \"Guardian\" Rifle"
 description = """Go in prepared for the worst. Stage your ambushes with this state-of-the-art tactical rifle."""
 
 [items.Craftplan_Firearm_ShotgunAGen_AddOn_PostApo]
@@ -1577,7 +1577,7 @@ description = """This single-shot shotgun not only will obliterate multiple enem
 
 [items.Craftplan_Firearm_Shotgun_Tactical]
 id = -1
-name = "HTU "Dispatcher" Shotgun"
+name = "HTU \"Dispatcher\" Shotgun"
 description = """Dispatch heavy forces against your enemies. Load up with this tactical shotgun for supremely efficient clear-outs."""
 
 [items.Craftplan_Firearm_SubmachineA_SpecialAgent]
@@ -1828,7 +1828,7 @@ description = """Use your charged attacks to power through enemies with this nex
 
 [items.Craftplan_Melee_BigHammer_Tactical]
 id = -1
-name = "HTU "HyperArgument" Hammer"
+name = "HTU \"HyperArgument\" Hammer"
 description = """Your best friend in emergency situations, this tactical hammer will knock the wind out of any enemy. 100% guaranteed efficiency."""
 
 [items.Craftplan_Melee_Cane_SpecialAgent]
@@ -2770,7 +2770,7 @@ description = """CHANGE_ME"""
 
 [items.Firearm_Rifle_Tactical]
 id = -1
-name = "HTU "Guardian" Rifle"
+name = "HTU \"Guardian\" Rifle"
 description = """CHANGE_ME"""
 
 [items.Firearm_Sharpshooter]
@@ -2830,7 +2830,7 @@ description = """CHANGE_ME"""
 
 [items.Firearm_Shotgun_Tactical]
 id = -1
-name = "HTU "Dispatcher" Shotgun"
+name = "HTU \"Dispatcher\" Shotgun"
 description = """CHANGE_ME"""
 
 [items.Firearm_SubmachineA_SpecialAgent]
