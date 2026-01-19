@@ -3067,76 +3067,6 @@ id = -1
 name = "Grim Scepter"
 description = """CHANGE_ME"""
 
-[items.HellraidRank_1]
-id = -1
-name = "Outlander"
-description = """You are a stranger in these lands. The wretched creatures inhabiting Ba'al's Temple aren't afraid of you. Use your Foul Blade to teach them otherwise."""
-
-[items.HellraidRank_10]
-id = -1
-name = "Nemesis"
-description = """Some would call you a hero. Ba'al and his forces call you their nemesis, the Surtr wielding arch-enemy that is responsible for their failure. They won't forget."""
-
-[items.HellraidRank_11]
-id = -1
-name = "Shieldbearer"
-description = """As you explore Ba’al’s Temple, you learn more about the heroes who preceded you. One of them, Lord Hector, wielded powerful, thunder-imbued equipment. Use Shock Bearer to safeguard yourself from incoming attacks."""
-
-[items.HellraidRank_12]
-id = -1
-name = "Thunder Lord"
-description = """Lord Hector’s last and strongest weapon, Thunder Eagle is a powerful mace that will crush every vile creature that you encounter in The Temple."""
-
-[items.HellraidRank_13]
-id = -1
-name = "Vanquisher"
-description = """Vanquish Ba'al's skeleton hordes with their own weapon - a powerful Bonecruncher."""
-
-[items.HellraidRank_2]
-id = -1
-name = "Wanderer"
-description = """You wander deeper and deeper into Ba'al's Temple. Keep your Gut Spiller close."""
-
-[items.HellraidRank_3]
-id = -1
-name = "Looter"
-description = """Looting is in your blood. Your Grim Scepter will be a nice addition to your growing collection."""
-
-[items.HellraidRank_4]
-id = -1
-name = "Pillager"
-description = """The treasures of Ba'al's Temple are yours to claim. Your Limb Cutter can make sure no one else lays hands on them."""
-
-[items.HellraidRank_5]
-id = -1
-name = "Raider"
-description = """After many raids, you’ve become stronger. With the Head Smasher at hand, you are a true raider."""
-
-[items.HellraidRank_6]
-id = -1
-name = "Daredevil"
-description = """You aren't afraid of the dangers that lie ahead of you. Carve up your enemies with the Ruffian Sword."""
-
-[items.HellraidRank_7]
-id = -1
-name = "Warrior"
-description = """You never lay down your sword. Use this strength and make good use of your Crusader's Remorse."""
-
-[items.HellraidRank_8]
-id = -1
-name = "Berserker"
-description = """The rage of your blade evokes terror in your enemies' hearts. Wield the mighty Hell Splitter and unleash your wrath."""
-
-[items.HellraidRank_9]
-id = -1
-name = "Champion"
-description = """You are a formidable foe. Do Ba’al’s forces stand a chance against your Battle Mallet?"""
-
-[items.Hellraid_Coin]
-id = -1
-name = "CHANGE_ME"
-description = """Coins found in Hellraid. Used to buy weapons from the Hellraid Shop."""
-
 [items.HrBigAxeLegendary_R10_SHOP]
 id = -1
 name = "Legendary Surtr"
@@ -3233,52 +3163,52 @@ description = """Practice your golf swings with this iconic Left 4 Dead 2 weapon
 [items.LiveOps_Trick_Pick]
 id = -1
 name = "Zaghnal"
-description = """CHANGE_ME"""
+description = """"""
 
 [items.Liveops_Christmas_Candy_1]
 id = -1
 name = "Gingerbread Man"
-description = """CHANGE_ME"""
+description = """"""
 
 [items.Liveops_Christmas_Candy_2]
 id = -1
 name = "Candy Fruits"
-description = """CHANGE_ME"""
+description = """"""
 
 [items.Liveops_Christmas_Candy_3]
 id = -1
 name = "Candy Canes"
-description = """CHANGE_ME"""
+description = """"""
 
 [items.Liveops_Christmas_Candy_4]
 id = -1
 name = "Chocolate Box"
-description = """CHANGE_ME"""
+description = """"""
 
 [items.Liveops_Christmas_Candy_5]
 id = -1
 name = "Christmas Candy"
-description = """CHANGE_ME"""
+description = """"""
 
 [items.Liveops_Christmas_Candy_6]
 id = -1
 name = "Candy Box"
-description = """CHANGE_ME"""
+description = """"""
 
 [items.Liveops_Christmas_Candy_7]
 id = -1
 name = "Christmas Bauble"
-description = """CHANGE_ME"""
+description = """"""
 
 [items.Liveops_Christmas_Candy_8]
 id = -1
 name = "Christmas Cracker"
-description = """CHANGE_ME"""
+description = """"""
 
 [items.Liveops_Melee_Crowbar_Christmas_Candy_Crusher]
 id = -1
 name = "Candy Crusher"
-description = """CHANGE_ME"""
+description = """"""
 
 [items.Lockpick_Item]
 id = -1
@@ -3907,7 +3837,7 @@ description = """CHANGE_ME"""
 
 [items.Melee_BigHammer_Tactical]
 id = -1
-name = "HTU "HyperArgument" Hammer"
+name = "HTU \"HyperArgument\" Hammer"
 description = """CHANGE_ME"""
 
 [items.Melee_Bow]
@@ -5740,6 +5670,11 @@ id = -1
 name = "Tapes"
 description = """CHANGE_ME"""
 
+[items.Test_Weapon]
+id = -1
+name = "Test_Weapon"
+description = "Gives a machete without name."
+
 [items.Throwable_BleedingDecoy]
 id = -1
 name = "Shrapnel Trap Bomb"
@@ -5758,7 +5693,7 @@ description = """Blue Flare"""
 [items.Throwable_Btz_Flare]
 id = -1
 name = "CHANGE_ME"
-description = """Flares which can be used as portable safe zones"""
+description = """Flares which can be used as portable safe zones."""
 
 [items.Throwable_BurningShuriken]
 id = -1
@@ -5793,22 +5728,22 @@ description = """CHANGE_ME"""
 [items.Throwable_Easter_Egg_Fire]
 id = -1
 name = "Fire Egg"
-description = """CHANGE_ME"""
+description = """"""
 
 [items.Throwable_Easter_Egg_Freeze]
 id = -1
 name = "Frost Egg"
-description = """CHANGE_ME"""
+description = """"""
 
 [items.Throwable_Easter_Egg_Poison]
 id = -1
 name = "Poison Egg"
-description = """CHANGE_ME"""
+description = """"""
 
 [items.Throwable_Easter_Egg_Ram]
 id = -1
 name = "Knockout Egg"
-description = """CHANGE_ME"""
+description = """"""
 
 [items.Throwable_ExplosiveBomb]
 id = -1
