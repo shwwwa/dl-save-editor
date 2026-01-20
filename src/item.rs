@@ -21,10 +21,15 @@ impl ItemTranslations {
         Ok(translations)
     }
 
-    pub fn get_name(&self, key: &str) -> String {
-        self.buffs
-            .get(key)
+    pub fn get_name_and_description(&self, key: &str) -> (String, String) {
+        let item = self.buffs.get(key);
+        let name = item
             .map(|entry| entry.name.clone())
-            .unwrap_or_else(|| key.to_string())
+            .unwrap_or_else(|| key.to_string());
+        let description = item
+            .map(|entry| entry.description.clone())
+            .unwrap_or_else(|| key.to_string());
+
+        (name, description)
     }
 }

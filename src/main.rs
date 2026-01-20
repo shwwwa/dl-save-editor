@@ -215,6 +215,9 @@ impl MyApp {
             }
 
             for (i, item) in slots.iter().enumerate() {
+                let (name, description) =
+                    self.item_translations.get_name_and_description(&item.name);
+
                 ui.horizontal(|ui| {
                     ui.label(
                         egui::RichText::new(format!("{:2}", i + 1))
@@ -223,9 +226,8 @@ impl MyApp {
                             .strong(),
                     );
 
-                    ui.label(
-                        egui::RichText::new(self.item_translations.get_name(&item.name)).strong(),
-                    );
+                    ui.label(egui::RichText::new(name).strong())
+                        .on_hover_text(description);
 
                     /* -1 is used when item was given via dev tools in some cases */
                     if item.quantity != 1 && item.quantity != -1 {
@@ -259,6 +261,9 @@ impl MyApp {
             }
 
             for (i, item) in slots.iter().enumerate() {
+                let (name, description) =
+                    self.item_translations.get_name_and_description(&item.name);
+
                 ui.horizontal(|ui| {
                     ui.label(
                         egui::RichText::new(format!("{:2}", i + 1))
@@ -267,9 +272,8 @@ impl MyApp {
                             .strong(),
                     );
 
-                    ui.label(
-                        egui::RichText::new(self.item_translations.get_name(&item.name)).strong(),
-                    );
+                    ui.label(egui::RichText::new(name).strong())
+                        .on_hover_text(description);
 
                     /* -1 is used when item was given via dev tools in some cases */
                     if item.quantity != 1 && item.quantity != -1 {
@@ -312,6 +316,8 @@ impl MyApp {
             }
 
             for (i, item) in all_items.iter().enumerate() {
+                let (name, description) =
+                    self.item_translations.get_name_and_description(&item.name);
                 ui.horizontal(|ui| {
                     ui.label(
                         egui::RichText::new(format!("{:2}", i + 1))
@@ -319,9 +325,8 @@ impl MyApp {
                             .background_color(save::get_color(item))
                             .strong(),
                     );
-                    ui.label(
-                        egui::RichText::new(self.item_translations.get_name(&item.name)).strong(),
-                    );
+                    ui.label(egui::RichText::new(name).strong())
+                        .on_hover_text(description);
 
                     if item.quantity > 1 {
                         ui.label(format!("x{}", item.quantity));
@@ -387,6 +392,10 @@ impl eframe::App for MyApp {
                     }
 
                     if ui.button("Save").clicked() {
+                        ui.close();
+                    }
+
+                    if ui.button("Import").clicked() {
                         ui.close();
                     }
 
