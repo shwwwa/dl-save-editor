@@ -118,7 +118,7 @@ impl MyApp {
     }
 
     /** Shows player stats on the screen. */
-    fn show_player_stats(&self, ui: &mut egui::Ui) {
+    fn show_player_stats(&mut self, ui: &mut egui::Ui) {
         ui.group(|ui| {
             ui.heading("Player stats");
             ui.horizontal(|ui| {
@@ -129,9 +129,23 @@ impl MyApp {
             });
             ui.horizontal(|ui| {
                 ui.label("Cash:".to_string());
-                ui.label(
-                    egui::RichText::new(format!("{}", self.save.player.inventory.cash)).strong(),
-                );
+
+                let mut cash_input = self.save.player.inventory.cash.to_string();
+                let cash_edit = egui::TextEdit::singleline(&mut cash_input).desired_width(80.);
+                let response = ui.add(cash_edit);
+
+                if cash_input.parse::<i32>().is_err() && !cash_input.is_empty() {
+                    ui.painter().rect_filled(
+                        response.rect,
+                        4.,
+                        egui::Color32::RED.linear_multiply(0.4),
+                    );
+                }
+
+                if let Ok(parsed) = cash_input.parse::<i32>() {
+                    self.save.player.inventory.cash = parsed;
+                }
+
                 ui.label("$".to_string());
             });
         });

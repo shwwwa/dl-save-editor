@@ -159,7 +159,7 @@ impl Rarity {
 
     pub fn to_color(&self) -> Color32 {
         match self {
-            Rarity::White => Color32::WHITE,
+            Rarity::White => Color32::GRAY,
             Rarity::Green => Color32::GREEN,
             Rarity::Blue => Color32::from_rgb(80, 160, 255),
             Rarity::Violet => Color32::from_rgb(200, 100, 255),

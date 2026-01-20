@@ -30,6 +30,10 @@ impl ItemTranslations {
             .map(|entry| entry.description.clone())
             .unwrap_or_else(|| key.to_string());
 
-        (name, description)
+        if description.is_empty() {
+            (name, key.to_string())
+        } else {
+            (name, description)
+        }
     }
 }
