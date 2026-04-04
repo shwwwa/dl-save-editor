@@ -827,10 +827,7 @@ description = """Lighter Gas"""
 [items.Craft_MetalScrap]
 id = -1
 name = "Metal Parts"
-description = """Every handyman needs some metal parts. Used for lots of crafts, but also to repair your weapons. Decisions, decisions…
-Who doesn't love metal scraps? The question is, will you use them to repair your weapon? Or make a nice ashtray?
-
-CONFLICT: both _D and _SD were present"""
+description = """Every handyman needs some metal parts. Used for lots of crafts, but also to repair your weapons. Decisions, decisions…"""
 
 [items.Craft_Nails]
 id = -1
@@ -1414,9 +1411,7 @@ description = """So… this should open up a pretty good-sized wound… and then
 id = -1
 name = "Ben Franklin's Key"
 description = """Use this on a melee weapon and listen to the sizzle of electrocuted flesh! (Do not inhale burning zombie fumes.)
-Adds electricity to any melee weapon.
-
-CONFLICT: both _D and _SD were present"""
+Adds electricity to any melee weapon."""
 
 [items.Craftplan_ElectricShield]
 id = -1
@@ -1742,9 +1737,7 @@ description = """Ready to hunt the big game? Prepare for the Night Hunter's inva
 id = -1
 name = "Organic Medkit"
 description = """Organic mixture of local plants that heals wounds.
-Like a regular medkit, but with a greater sense of smugness.
-
-CONFLICT: both _D and _SD were present"""
+Like a regular medkit, but with a greater sense of smugness."""
 
 [items.Craftplan_MedKit_Algae]
 id = -1
@@ -1755,9 +1748,7 @@ description = """A recipe for natural medicine. In other words: how to create me
 id = -1
 name = "Medkit"
 description = """Everything required to heal wounds and bruises.
-This literally is the cure for what ails you.
-
-CONFLICT: both _D and _SD were present"""
+This literally is the cure for what ails you."""
 
 [items.Craftplan_MedKit_Large_Natural]
 id = -1
@@ -2144,17 +2135,13 @@ description = """Sure, some people might consider it a little sacrilegious. But 
 id = -1
 name = "Flammable liquid"
 description = """Don't play with matches and alcohol they said. But why not I say! Throw a whisky bottle at an Infected and attack with a fire weapon. Pyromaniacs love it. So should you!
-Enhances effects of fire and fire blueprints.
-
-CONFLICT: both _D and _SD were present"""
+Enhances effects of fire and fire blueprints."""
 
 [items.Craftplan_ThrowableWater]
 id = -1
 name = "Conducting liquid"
 description = """There's no need to explain that some liquids conduct electricity, right? Put some water into a bottle, throw that bottle at an Infected, attack with an electric weapon. Results? Galvanizing!
-Enhances effects of electricity and electric blueprints.
-
-CONFLICT: both _D and _SD were present"""
+Enhances effects of electricity and electric blueprints."""
 
 [items.Craftplan_Throwable_ExplosiveBomb]
 id = -1
@@ -2839,10 +2826,7 @@ description = """Standard 2xAA flashlight"""
 [items.Flashlight_Battery]
 id = -1
 name = "Flashlight Battery"
-description = """Battery for a flashlight
-Batteries used for your flashlight.
-
-CONFLICT: both _D and _SD were present"""
+description = """Batteries used for your flashlight."""
 
 [items.Flashlight_Manual]
 id = -1
@@ -2997,10 +2981,7 @@ description = """CHANGE_ME"""
 [items.InfectionSuppressant_Medium]
 id = -1
 name = "Relief Pills"
-description = """Suppresses effects of the infection
-Anti-inflammatory drugs that give you temporary relief from the side-effects of infection.
-
-CONFLICT: both _D and _SD were present"""
+description = """Anti-inflammatory drugs that give you temporary relief from the side-effects of infection."""
 
 [items.ItemBundle]
 id = -1
@@ -5670,10 +5651,7 @@ description = """Illuminate the sky above Harran with an impressive display of f
 [items.Throwable_Flare]
 id = -1
 name = "Flare"
-description = """Flare
-Flares which can be used as portable safe zones.
-
-CONFLICT: both _D and _SD were present"""
+description = """Flares which can be used as portable safe zones."""
 
 [items.Throwable_FreezeBomb]
 id = -1
