@@ -58,6 +58,36 @@ id = -1
 name = "AAAAA_AxeBigAGen"
 description = """Test item made by developers to test axes."""
 
+[items.AI_Throwable_Stone]
+id = -1
+name = "AI_Throwable_Stone"
+description = """Used by AI in-game. Throws out any weapon you're holding when given to player."""
+
+[items.AI_Throwable_Knife]
+id = -1
+name = "AI_Throwable_Knife"
+description = """Used by AI in-game. Throws out any weapon you're holding when given to player."""
+
+[items.AI_Throwable_Knife_L2]
+id = -1
+name = "AI_Throwable_Knife_L2"
+description = """Used by AI in-game. Throws out any weapon you're holding when given to player."""
+
+[items.AI_Throwable_Knife_L4]
+id = -1
+name = "AI_Throwable_Knife_L4"
+description = """Used by AI in-game. Throws out any weapon you're holding when given to player."""
+
+[items.AI_Throwable_KnifePoison]
+id = -1
+name = "AI_Throwable_KnifePoison"
+description = """Used by AI in-game. Throws out any weapon you're holding when given to player."""
+
+[items.AI_Throwable_Knife_Hellraid]
+id = -1
+name = "AI_Throwable_Knife_Hellraid"
+description = """Used by AI in-game. Throws out any weapon you're holding when given to player."""
+
 [items.Ammo_PistolBig]
 id = -1
 name = "Pistol Ammo"
@@ -71,22 +101,22 @@ description = """"""
 [items.Ammo_RifleBig]
 id = -1
 name = "Rifle Ammo"
-description = """Rifle Ammo"""
+description = """"""
 
 [items.Ammo_RifleSmall]
 id = -1
 name = "Rifle Ammo"
-description = """Rifle Ammo"""
+description = """"""
 
 [items.Ammo_ShotgunBig]
 id = -1
 name = "Shotgun Ammo"
-description = """Shotgun Ammo"""
+description = """"""
 
 [items.Ammo_ShotgunSmall]
 id = -1
 name = "Shotgun Ammo"
-description = """Shotgun Ammo"""
+description = """"""
 
 [items.Bndl_Batteries_Flares_Small]
 id = -1
