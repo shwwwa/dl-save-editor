@@ -142,6 +142,10 @@ impl MyApp {
                     );
                 }
 
+                if cash_input.is_empty() {
+                    self.save.player.inventory.cash = 0;
+                }
+
                 if let Ok(parsed) = cash_input.parse::<i32>() {
                     self.save.player.inventory.cash = parsed;
                 }

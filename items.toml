@@ -16,7 +16,7 @@ description = """Test item made by developers to test confusion attacks."""
 [items.AAA_TEST_PHYSICS_DAMAGE]
 id = -1
 name = "AAA_TEST_PHYSICS_DAMAGE"
-description = """Test item made by developers to test confusion attacks."""
+description = """Test item made by developers to test physics attacks."""
 
 [items.AAA_Melee_ThrowingStar]
 id = -1
@@ -61,12 +61,12 @@ description = """Test item made by developers to test axes."""
 [items.Ammo_PistolBig]
 id = -1
 name = "Pistol Ammo"
-description = """Pistol Ammo"""
+description = """"""
 
 [items.Ammo_PistolSmall]
 id = -1
 name = "Pistol Ammo"
-description = """Pistol Ammo"""
+description = """"""
 
 [items.Ammo_RifleBig]
 id = -1
@@ -436,7 +436,8 @@ description = """Why didn’t I think of this earlier?? Shield! Of course! I pat
 [items.Collectable_BattleJournal_16]
 id = -1
 name = "MARVIN ZUCKER’S BATTLE JOURNAL. EPILOGUE"
-description = """I knew my run of luck was too good to be true. One of those filthy, stinking rotters finally surprised me and took a chunk out of my shoulder. So, okay, real quick here, before I put an end to this foolishness once and for all… here’s the plot to my final novel. Maybe whoever finds this will have the kindness and the way with words to put it all down on paper for me. Okay, so, a guy gets inducted into an interstellar military force, and deployed to a distant planet, and the C.O. talks to his men and he says, “Boys, whatever you do, do NOT have sex with the local women!” But these chicks have purple skin and huge bazongas, and Our Hero can’t help himself, and then he ends up infected with this alien STD. And then, this is the really good bit, he CAN’T GO BACK TO EARTH. The military won’t let him, ’cause he’s contagious! So he gets sent to a quarantine planet! And he’s got to find out what the origin of the disease is, or it’ll slowly kill him! Hmmm…now that I think about it, that plot might have been influenced by my current predicament. Just a bit. Not that I had sex with a rotter or anything. I’m just sayin’.\r\nMarvin Zucker, signing off."""
+description = """I knew my run of luck was too good to be true. One of those filthy, stinking rotters finally surprised me and took a chunk out of my shoulder. So, okay, real quick here, before I put an end to this foolishness once and for all… here’s the plot to my final novel. Maybe whoever finds this will have the kindness and the way with words to put it all down on paper for me. Okay, so, a guy gets inducted into an interstellar military force, and deployed to a distant planet, and the C.O. talks to his men and he says, “Boys, whatever you do, do NOT have sex with the local women!” But these chicks have purple skin and huge bazongas, and Our Hero can’t help himself, and then he ends up infected with this alien STD. And then, this is the really good bit, he CAN’T GO BACK TO EARTH. The military won’t let him, ’cause he’s contagious! So he gets sent to a quarantine planet! And he’s got to find out what the origin of the disease is, or it’ll slowly kill him! Hmmm…now that I think about it, that plot might have been influenced by my current predicament. Just a bit. Not that I had sex with a rotter or anything. I’m just sayin’.
+Marvin Zucker, signing off."""
 
 [items.Collectable_Decoration_01]
 id = -1
@@ -578,71 +579,6 @@ id = -1
 name = "Note #22"
 description = """Neil- \r\n\r\n\r\nYou know the magazine supports you—always. And no one’s saying you don’t know what you’re doing. You’ve been to too many places where you were the only one who did know what he was doing. But this one is different. \r\n\r\n\r\nHarran isn’t just another basket case, with a madman running the show. From what we’re hearing (and it’s not much), the Harran virus is now completely out of control. The effects of this disease are so uniquely horrifying that walling in the city and putting a man like Suleiman in charge actually makes a degree of sense.\r\n\r\n\r\nAnyway, we can’t get you in through any of our channels. I won’t say that we tried to, but we did look into what would happen if we attempted it: They were on us in seconds. People are watching us, and they’re probably watching you, so be careful how you send information. And to whom. \r\n\r\n\r\nLast thing. If you do somehow manage to get into Harran, you’re going to have one hell of time finding a way out. That place is sealed tight. \r\n\r\n\r\nGood luck, old friend. \r\n\r\nYou’ve got guts, but it’s luck you’re going to need most.\r\n\r\n\r\n—Chris"""
 
-[items.Collectable_Note_Hellraid_01]
-id = -1
-name = "The Count's Blood-covered Letter"
-description = """To my trusted vassal, Baron Arkel,\r\n \r\n\r\n\r\n I have received terrifying news. Our northern lands are being ravaged by bandits.\r\n \r\n\r\n\r\n Several villages have been pillaged and burned to the ground, the villagers abducted or slaughtered. Survivors have given horrible accounts of these raids.\r\n \r\n\r\n\r\n We sent Lord Hector to verify their reports, but he and his party seem to have gone missing.\r\n \r\n\r\n\r\n That is why I am coming to you, Baron Arkel, and requesting your help. Gather your men and head out as quickly as you can. My messenger will lead you to the ruined temple which we believe to be the hideout of the raiders.\r\n \r\n\r\n\r\n Signed, \r\n\r\n Count Begeor"""
-
-[items.Collectable_Note_Hellraid_02]
-id = -1
-name = "Vara's Request"
-description = """To Sister Yeter,\r\n \r\n\r\n\r\n Our Seekers have returned from their journey. They have brought captives. The poor, captured souls are still shaking with fear after what they had experienced. We have given them food and water. I will send them down shortly, so be ready. Perhaps there are Ba'al Chosen among them. \r\n \r\n\r\n\r\n Our Lady Anat has blessed the Seekers. She has called on us to hasten their future excursions. She is concerned that the Count may soon figure everything out and send more than just unprepared soldiers.\r\n \r\n\r\n\r\n Sister, please, send more captives, so we can protect the temple.\r\n \r\n\r\n\r\n Sister Vara"""
-
-[items.Collectable_Note_Hellraid_03]
-id = -1
-name = "Library Notes"
-description = """In these walls, among these books, faith in Ba'al still remains. Even though years have passed since the Great Betrayal, the heresy of our ancestors, His Temple is still standing as proof of the strength and immortality of our faith.'\r\n \r\n\r\n\r\n 'Each day, Anat teaches us how to worship Ba'al. She leads our research and reveals forgotten rituals to us. His sign is among them. Marked with blood on the altar, the symbol of Ba'al protects our chambers from intruders and heretics.'\r\n \r\n\r\n\r\n 'The stones shake in the walls, and the air grows thick. Ba'al is awakening. The Temple is coming alive. The time of great trials is nigh. Only our sacrifice can restore His glory.'"""
-
-[items.Collectable_Note_Hellraid_04]
-id = -1
-name = "The Last Report"
-description = """I was a part of Baron Arkel's expedition. We were supposed to drive off the groups of bandits that occupied the ruined temple. Too late did we realize we were dealing with a damned cult of a forgotten deity of these lands.\r\n \r\n\r\n\r\n During the battle, I was able to escape and take shelter in one of the chambers. The others were captured. Their screams and the sounds of torture echo throughout the entire building. Their souls are lost.\r\n \r\n\r\n\r\n Unless I do something, I will share the same fate. They are banging on the door. May my family forgive me."""
-
-[items.Collectable_Note_Hellraid_05]
-id = -1
-name = "Anat's Instructions"
-description = """To my Sisters, \r\n\r\n\r\n \r\nA common human soul cannot comprehend the hate devouring us. Our family has been through many wrongs by heretics and infidels. Ba'al, whom we serve, understands us. Our agony. Our misery. He too, feels it. \r\n\r\n\r\n \r\nOnly Ba'al Chosen, the most marked and tormented souls of these lands, can feel our agony and contribute to His great cause. Our Seekers are traveling to distant cities and villages, searching salons and gutters for wicked hearts and souls. \r\n\r\n\r\n \r\nBring the prisoners here, to this very chamber. This, my Sisters, is where we will break them. For it is only by forging the flaming iron of their tormented souls that we can form their hate. \r\n\r\n\r\n \r\nMany will come to the chamber, but few will pass the trial. \r\n"""
-
-[items.Collectable_Note_Hellraid_06]
-id = -1
-name = "The appearance of the Chosen One"
-description = """Sister Vara, \r\n\r\n\r\n \r\nLet us rejoice! Ba'al has heard the prayers of Our Lady! The first Chosen One has emerged from the latest batch of captives. He endured all the trials his soul was subjected to and is ready to serve our Lord. \r\n\r\n\r\n \r\nHis soul holds unheard sorrow and grief toward this world, and his conscience is marked with a brutal past. \r\n"""
-
-[items.Collectable_Note_Hellraid_07]
-id = -1
-name = "Anat's Letter"
-description = """My dearest, \r\n \r\n\r\n \r\n Our suffering is coming to its end. After months of searching, we have found the first of the Chosen Ones. We will begin his transformation tomorrow. Bless his corrupted soul. May his torment be Your nourishment. \r\n \r\n\r\n \r\n I can feel Your hatred and impatience. Soon, we will depart from the prison of this Temple. We will reclaim what was so brutally taken away from us. \r\n \r\n\r\n \r\n Yours, \r\n \r\n Anat"""
-
-[items.Collectable_Note_Hellraid_08]
-id = -1
-name = "The Fate of the Chosen One – Part One"
-description = """Our Lady Anat has taken the Chosen One to the final resting place of the last ruler devoted to Ba'al – the tomb of King Jaheal. A passionate fanatic during his lifetime, Jaheal built this Temple to glorify Ba'al through battle and blood sacrifice. After the king's death, his tomb became a great catalyst of power.\r\n \r\n\r\n\r\n Our Lady took the Chosen One's hand and placed it on the stone tomb. Calling Ba'al, she asked for His blessing and strength. Barely have we stepped away and the Chosen One’s legs buckled."""
-
-[items.Collectable_Note_Hellraid_09]
-id = -1
-name = "The Fate of the Chosen One – Part Two"
-description = """We led the Chosen One into the middle of the arena. When he noticed the stocks, he became terrified. He struggled, trying to escape. I helped Our Lady hold him down and restrain him as we locked him in the stocks with Clavis' powerful magic.\r\n \r\n\r\n\r\n Our Lady took an axe and smashed Clavis Stone into pieces with the Surtr blade. 'Take these three parts and place them on the pedestals around the arena. May the vision of liberation torment his soul.' The Chosen One fought in panic, trying to free himself from the wooden shackles. The sounds of his struggle resounded throughout the Temple for the following days and nights. Sister Vera and I took turns keeping watch over him as his suffering revealed his true nature. As Our Lady Anat predicted, he was transforming into a faithful servant of Ba'al."""
-
-[items.Collectable_Note_Hellraid_10]
-id = -1
-name = "Mysterious Book"
-description = """Creatures from Parallel Dimensions' by Lorius von Mount Green\r\n\r\n\r\n\r\n'During my interdimensional voyages, I have encountered numerous strange creatures. However, the ones that surprised me the most were the creatures of Earth. As example, let us consider the one-headed cerberus, which humans call 'a man's best friend – dog.' Or minotaurs without any human traits whatsoever – they call them bulls. When I learned that some eat their meat, I was horrified!\r\n\r\n\r\n\r\nBut the strangest experience was my encounter with the Giant Panda. I prepared for weeks by studying human customs and beliefs. Finally, I stood face to face with the Giant Panda and waited. And waited. I kept waiting… and nothing. The 'Giant Panda' offered me no wisdom, presenting me no riddle of the fleeting nature of the human body. All it did was slowly chew on a bamboo shoot.'\r\n"""
-
-[items.Collectable_Note_Hellraid_11]
-id = -1
-name = "Lord Hector’s Expedition"
-description = """So it has come to this. Only I am left alive. A leader, with no party to lead. A knight fighting for a lost cause. Farewell, o hero’s glory. Farewell, my promised fiefs.\r\n \r\n\r\n For even if by some miracle I return, what shall I tell the Count? That I failed my mission? That the Temple shall forever cast its shadow upon his lands? Nay, one acts not so with Count Begeor. He brooks no excuses. And I, Lord Hector de Beaumont, could never bear such a stain on my honor. Better by far would it have been to die in battle, alongside you, my dear comrades…\r\n \r\n\r\n But wait.\r\n \r\n\r\n This voice. A voice that whispers to me words I cannot comprehend. Who speaks so to me? Be you a demon? Or does my mind slip so soon? Or… does some man wish to help?\r\n \r\n\r\n It must be so. I must have faith I am not alone in this Temple. This voice could be my last hope. Perhaps I can accomplish my task yet. But here, in this room, I hear him no longer. I must press forward.\r\n \r\n\r\n Farewell, my comrades. Forces of evil, behold! Lord Hector lives still!"""
-
-[items.Collectable_Note_Hellraid_12]
-id = -1
-name = "Lord Hector’s Obsession"
-description = """From chamber to chamber I trekked, my mace swinging ferociously, cracking the heads of countless foes. A true chorus of devastation!\r\n \r\n\r\n But as time flowed on, I heard not the voice which whispered to me prior. In despair, I lost all hope to ever hear him again.\r\n \r\n\r\n Yet anon he spoke! Louder than ever! He called my name. My heart pounds. Can it be there someone else survives in this building? Someone powerful enough to use magic in this forsaken place?\r\n \r\n\r\n I still cannot comprehend what he says, his language remains a cipher. Yet it is clear I must press on. I must reach the third floor.\r\n \r\n\r\n I hope he aids me, for I cannot aid myself. No rest comes to me. Each time I close my eyes, I see only them, my fallen party. Their bodies mutilated and deformed, their eyes empty. I must avenge them."""
-
-[items.Collectable_Note_Hellraid_13]
-id = -1
-name = "Lord Hector’s Demise"
-description = """What have I done!\r\n\r\n\r\nThe voice I hoped would guide me through the darkness led me to my doom! His words I cannot decipher, his intentions I cannot fathom.\r\n\r\n\r\nThe closer I wend to the heart of this vile place, the more horrifying the visions become. All whom I fought and killed during my crusaders now reach out to me. Their bodies covered in blood, they scream. “Butcher.” “Murderer.” Their hatred corrupts me.\r\n\r\n\r\nO cursed man, speak to me in clear words! Give me hope or I shall end my suffering at once. I shall not allow this evil to consume my soul. I shall not become one of them!\r\n\r\n\r\nSpeak!"""
-
 [items.Collectable_Note_LeglessSpider_01]
 id = -1
 name = "Note #30"
@@ -781,10 +717,7 @@ description = """CHANGE_ME"""
 [items.Craft_Alcohol]
 id = -1
 name = "Alcohol"
-description = """Alcohol
-Bottle of strong alcohol. Used for Medkits, Molotovs, etc.
-
-CONFLICT: both _D and _SD were present"""
+description = """Bottle of strong alcohol. Used for Medkits, Molotovs, etc."""
 
 [items.Craft_Bandages]
 id = -1
@@ -804,12 +737,12 @@ description = """Used mostly for things that go BOOM! (Try not to mix with ammon
 [items.Craft_BomberKidney]
 id = -1
 name = "Bomber Kidney"
-description = """CHANGE_ME"""
+description = """"""
 
 [items.Craft_BrainTissue]
 id = -1
-name = "CHANGE_ME"
-description = """Brain Tissue"""
+name = "Brain Tissue"
+description = """"""
 
 [items.Craft_DuctTape]
 id = -1
@@ -902,7 +835,7 @@ description = """When you need to connect this with that - they're priceless. Us
 [items.Craft_PrimeTissue]
 id = -1
 name = "Bolter tissue"
-description = """CHANGE_ME"""
+description = """"""
 
 [items.Craft_PutrescentLiver]
 id = -1
@@ -922,7 +855,7 @@ description = """Razors, sawblades, paper cutters. Not good enough to serve as a
 [items.Craft_RustyScrap_Event]
 id = -1
 name = "Scrap"
-description = """CHANGE_ME"""
+description = """"""
 
 [items.Craft_Shroom]
 id = -1
@@ -1052,7 +985,7 @@ description = """Improves Durability (lvl. 2) of your melee weapon."""
 [items.Craft_Upgrade_DurL2Bal]
 id = -1
 name = "Knight"
-description = """Improves both Durability (lvl. 2) and Handling (lvl. 1) of your melee weapon.\r\n Select a weapon in the Inventory and press %IF_KEYBOARD([F6]|&[LT]&) to use the Upgrade."""
+description = """Improves both Durability (lvl. 2) and Handling (lvl. 1) of your melee weapon."""
 
 [items.Craft_Upgrade_DurL2BalL2]
 id = -1
@@ -1283,7 +1216,7 @@ description = """The very definition of style. This gaming bow will never be out
 
 [items.Craftplan_Bow_UrbanTrapper]
 id = -1
-name = "&Bow_UrbanTrapper_N&"
+name = "Ranger Bow"
 description = """If you're trapped in a quarantined, zombie-infested city, archery is one of the few leisure activities that you can really practice. Craft this baby and practice a lot. You'll like it. It's almost like yoga. Or pilates."""
 
 [items.Craftplan_Bullet_Grenade_Launcher_Freeze]
@@ -2165,7 +2098,7 @@ description = """Crunch up some of the local flora in the right proportions and 
 [items.Craftplan_Tazer]
 id = -1
 name = "230V"
-description = """For when you want to take someone down, but send the message, "You're not worth a bullet." (Or for when you're out of bullets.)"""
+description = """For when you want to take someone down, but send the message, \"You're not worth a bullet.\" (Or for when you're out of bullets.)"""
 
 [items.Craftplan_TheConstable]
 id = -1
@@ -2400,18 +2333,18 @@ description = """Remember the hand? Here's the ball…"""
 
 [items.Elemental_Bleeding_1]
 id = -1
-name = "Bleeding \r\n Cuts deep, adding small Bleeding effect to your attacks."
-description = """CHANGE_ME"""
+name = "Bleeding"
+description = """Cuts deep, adding small Bleeding effect to your attacks."""
 
 [items.Elemental_Bleeding_2]
 id = -1
-name = "Bleeding \r\n Cuts deep, adding medium Bleeding effect to your attacks."
-description = """CHANGE_ME"""
+name = "Bleeding"
+description = """Cuts deep, adding medium Bleeding effect to your attacks."""
 
 [items.Elemental_Bleeding_3]
 id = -1
-name = "Bleeding \r\n Cuts deep, adding strong Bleeding effect to your attacks."
-description = """CHANGE_ME"""
+name = "Bleeding"
+description = """Cuts deep, adding strong Bleeding effect to your attacks."""
 
 [items.Elemental_Bleeding_4]
 id = -1
@@ -6742,71 +6675,6 @@ id = -1
 name = "Truck Battery"
 description = """Truck Battery"""
 
-[items.Tut_Hellraid_10_Death]
-id = -1
-name = "CHANGE_ME"
-description = """Reach Hellraid Rank 10 to wield %COLOR(DD8B1B)Surtr%COLOR(RESET), legendary two-handed axe that can set your enemies on fire."""
-
-[items.Tut_Hellraid_11_Death]
-id = -1
-name = "CHANGE_ME"
-description = """Complete bounty to receive %COLOR(DD8B1B)Lightning Swan%COLOR(RESET), a masterfuly crafted sword imbued with thunder."""
-
-[items.Tut_Hellraid_12_Death]
-id = -1
-name = "CHANGE_ME"
-description = """Complete Hellraid quests to obtain %COLOR(DD8B1B)Corrupted Justice%COLOR(RESET), a powerful bow wielded once by Angels in their fight against forces from beneath."""
-
-[items.Tut_Hellraid_1_Death]
-id = -1
-name = "CHANGE_ME"
-description = """Remember – you have only %COLOR(DD8B1B)three lives%COLOR(RESET) in the Hellraid raid mode. Once they're gone, you'll %COLOR(DD8B1B)return to the lobby%COLOR(RESET)."""
-
-[items.Tut_Hellraid_2_Death]
-id = -1
-name = "CHANGE_ME"
-description = """Spend your %COLOR(DD8B1B)Coins%COLOR(RESET) to buy weapons in the %COLOR(DD8B1B)Hellraid Shop%COLOR(RESET). You'll be able to use them during your open-world adventures."""
-
-[items.Tut_Hellraid_3_Death]
-id = -1
-name = "CHANGE_ME"
-description = """To complete the Hellraid Raid Mode, gather %COLOR(DD8B1B)three parts of the Clavis Stone%COLOR(RESET) and place it on the arena to open the treasure vault."""
-
-[items.Tut_Hellraid_4_Death]
-id = -1
-name = "CHANGE_ME"
-description = """Fighting inside the Ba’al’s Temple will give you experience points needed to level up your %COLOR(DD8B1B)Hellraid Rank%COLOR(RESET). Each rank rewards you with a %COLOR(DD8B1B)new weapon%COLOR(RESET)."""
-
-[items.Tut_Hellraid_5_Death]
-id = -1
-name = "CHANGE_ME"
-description = """While in the Hellraid raid mode, search for %COLOR(DD8B1B)notes%COLOR(RESET) hidden throughout the level to learn %COLOR(DD8B1B)the story of the Ba’al’s Temple%COLOR(RESET)."""
-
-[items.Tut_Hellraid_6_Death]
-id = -1
-name = "CHANGE_ME"
-description = """Pay attention to %COLOR(DD8B1B)the icons on the minimap%COLOR(RESET) – use levers to open the grates locking some paths."""
-
-[items.Tut_Hellraid_7_Death]
-id = -1
-name = "CHANGE_ME"
-description = """Using %COLOR(DD8B1B)shrines%COLOR(RESET) removes Hell Seals from the locked doors."""
-
-[items.Tut_Hellraid_8_Death]
-id = -1
-name = "CHANGE_ME"
-description = """Use the %COLOR(DD8B1B)red portal%COLOR(RESET) in Lucius' study to enter the %COLOR(DD8B1B)Raid Mode%COLOR(RESET)."""
-
-[items.Tut_Hellraid_9_Death]
-id = -1
-name = "CHANGE_ME"
-description = """Reach Hellraid Rank 8 to obtain %COLOR(DD8B1B)Battle Mallet%COLOR(RESET), fast and brutal one-handed hammer."""
-
-[items.Tut_Hellraid_FinishScreen]
-id = -1
-name = "CHANGE_ME"
-description = """Thank you for playing Hellraid's first story update. We hope you enjoyed it!\r\n As we are now working on a second story update, we encourage you to check other activities in Hellraid – complete bounties to receive new rewards or try yourself in the Raid Mode."""
-
 [items.Unturned_HockeyStick]
 id = -1
 name = "Unturned Hockey Stick"
@@ -6826,16 +6694,6 @@ description = """This Unturned crossover weapon is so much more than your common
 id = -1
 name = "Valentine's Pack"
 description = """CHANGE_ME"""
-
-[items.VideoTutorial_ControlsLayout]
-id = -1
-name = "Video Tutorial: Controls Layout"
-description = """For which controls layout would you like to see the video tutorial?"""
-
-[items.X_PressStart_InitialScreen]
-id = -1
-name = "CHANGE_ME"
-description = """Press &[Start]&"""
 
 [items.ZZ2Patch_Melee_AxeBigB3]
 id = -1
@@ -8959,7 +8817,7 @@ description = """Extracted from deep in a frost-bound cave, Frosthander is a swo
 
 [items.ZZZZ_Throwable_WaterDLC]
 id = -1
-name = "&ZZZZ3_Craftplan_WaterDLC_N&"
+name = "Water 2.0"
 description = """Can be thrown at enemies to douse them with water. Works wonders with weapons imbued with electricity"""
 
 [items.collectable_buggy_01]

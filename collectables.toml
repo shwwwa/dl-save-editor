@@ -77,3 +77,69 @@ description = """[TRANSLATION:] Kornel? Czesiu found some people who can help us
 id = -1
 name = "Voice Mail #16"
 description = """[spoken during sexual intercourse] Farid? Can you…can you hear me? This is…your wife. I…I HATE you. I’ve hated you…for years. I’m with…Adnan…and he and I both wanted you to…hear us. [The panting gets louder, becomes screams of pleasure, and the call hangs up]"""
+
+# -- Hellraid --
+[items.Collectable_Note_Hellraid_01]
+id = -1
+name = "The Count's Blood-covered Letter"
+description = """To my trusted vassal, Baron Arkel,\r\n \r\n\r\n\r\n I have received terrifying news. Our northern lands are being ravaged by bandits.\r\n \r\n\r\n\r\n Several villages have been pillaged and burned to the ground, the villagers abducted or slaughtered. Survivors have given horrible accounts of these raids.\r\n \r\n\r\n\r\n We sent Lord Hector to verify their reports, but he and his party seem to have gone missing.\r\n \r\n\r\n\r\n That is why I am coming to you, Baron Arkel, and requesting your help. Gather your men and head out as quickly as you can. My messenger will lead you to the ruined temple which we believe to be the hideout of the raiders.\r\n \r\n\r\n\r\n Signed, \r\n\r\n Count Begeor"""
+
+[items.Collectable_Note_Hellraid_02]
+id = -1
+name = "Vara's Request"
+description = """To Sister Yeter,\r\n \r\n\r\n\r\n Our Seekers have returned from their journey. They have brought captives. The poor, captured souls are still shaking with fear after what they had experienced. We have given them food and water. I will send them down shortly, so be ready. Perhaps there are Ba'al Chosen among them. \r\n \r\n\r\n\r\n Our Lady Anat has blessed the Seekers. She has called on us to hasten their future excursions. She is concerned that the Count may soon figure everything out and send more than just unprepared soldiers.\r\n \r\n\r\n\r\n Sister, please, send more captives, so we can protect the temple.\r\n \r\n\r\n\r\n Sister Vara"""
+
+[items.Collectable_Note_Hellraid_03]
+id = -1
+name = "Library Notes"
+description = """In these walls, among these books, faith in Ba'al still remains. Even though years have passed since the Great Betrayal, the heresy of our ancestors, His Temple is still standing as proof of the strength and immortality of our faith.'\r\n \r\n\r\n\r\n 'Each day, Anat teaches us how to worship Ba'al. She leads our research and reveals forgotten rituals to us. His sign is among them. Marked with blood on the altar, the symbol of Ba'al protects our chambers from intruders and heretics.'\r\n \r\n\r\n\r\n 'The stones shake in the walls, and the air grows thick. Ba'al is awakening. The Temple is coming alive. The time of great trials is nigh. Only our sacrifice can restore His glory.'"""
+
+[items.Collectable_Note_Hellraid_04]
+id = -1
+name = "The Last Report"
+description = """I was a part of Baron Arkel's expedition. We were supposed to drive off the groups of bandits that occupied the ruined temple. Too late did we realize we were dealing with a damned cult of a forgotten deity of these lands.\r\n \r\n\r\n\r\n During the battle, I was able to escape and take shelter in one of the chambers. The others were captured. Their screams and the sounds of torture echo throughout the entire building. Their souls are lost.\r\n \r\n\r\n\r\n Unless I do something, I will share the same fate. They are banging on the door. May my family forgive me."""
+
+[items.Collectable_Note_Hellraid_05]
+id = -1
+name = "Anat's Instructions"
+description = """To my Sisters, \r\n\r\n\r\n \r\nA common human soul cannot comprehend the hate devouring us. Our family has been through many wrongs by heretics and infidels. Ba'al, whom we serve, understands us. Our agony. Our misery. He too, feels it. \r\n\r\n\r\n \r\nOnly Ba'al Chosen, the most marked and tormented souls of these lands, can feel our agony and contribute to His great cause. Our Seekers are traveling to distant cities and villages, searching salons and gutters for wicked hearts and souls. \r\n\r\n\r\n \r\nBring the prisoners here, to this very chamber. This, my Sisters, is where we will break them. For it is only by forging the flaming iron of their tormented souls that we can form their hate. \r\n\r\n\r\n \r\nMany will come to the chamber, but few will pass the trial. \r\n"""
+
+[items.Collectable_Note_Hellraid_06]
+id = -1
+name = "The appearance of the Chosen One"
+description = """Sister Vara, \r\n\r\n\r\n \r\nLet us rejoice! Ba'al has heard the prayers of Our Lady! The first Chosen One has emerged from the latest batch of captives. He endured all the trials his soul was subjected to and is ready to serve our Lord. \r\n\r\n\r\n \r\nHis soul holds unheard sorrow and grief toward this world, and his conscience is marked with a brutal past. \r\n"""
+
+[items.Collectable_Note_Hellraid_07]
+id = -1
+name = "Anat's Letter"
+description = """My dearest, \r\n \r\n\r\n \r\n Our suffering is coming to its end. After months of searching, we have found the first of the Chosen Ones. We will begin his transformation tomorrow. Bless his corrupted soul. May his torment be Your nourishment. \r\n \r\n\r\n \r\n I can feel Your hatred and impatience. Soon, we will depart from the prison of this Temple. We will reclaim what was so brutally taken away from us. \r\n \r\n\r\n \r\n Yours, \r\n \r\n Anat"""
+
+[items.Collectable_Note_Hellraid_08]
+id = -1
+name = "The Fate of the Chosen One – Part One"
+description = """Our Lady Anat has taken the Chosen One to the final resting place of the last ruler devoted to Ba'al – the tomb of King Jaheal. A passionate fanatic during his lifetime, Jaheal built this Temple to glorify Ba'al through battle and blood sacrifice. After the king's death, his tomb became a great catalyst of power.\r\n \r\n\r\n\r\n Our Lady took the Chosen One's hand and placed it on the stone tomb. Calling Ba'al, she asked for His blessing and strength. Barely have we stepped away and the Chosen One’s legs buckled."""
+
+[items.Collectable_Note_Hellraid_09]
+id = -1
+name = "The Fate of the Chosen One – Part Two"
+description = """We led the Chosen One into the middle of the arena. When he noticed the stocks, he became terrified. He struggled, trying to escape. I helped Our Lady hold him down and restrain him as we locked him in the stocks with Clavis' powerful magic.\r\n \r\n\r\n\r\n Our Lady took an axe and smashed Clavis Stone into pieces with the Surtr blade. 'Take these three parts and place them on the pedestals around the arena. May the vision of liberation torment his soul.' The Chosen One fought in panic, trying to free himself from the wooden shackles. The sounds of his struggle resounded throughout the Temple for the following days and nights. Sister Vera and I took turns keeping watch over him as his suffering revealed his true nature. As Our Lady Anat predicted, he was transforming into a faithful servant of Ba'al."""
+
+[items.Collectable_Note_Hellraid_10]
+id = -1
+name = "Mysterious Book"
+description = """Creatures from Parallel Dimensions' by Lorius von Mount Green\r\n\r\n\r\n\r\n'During my interdimensional voyages, I have encountered numerous strange creatures. However, the ones that surprised me the most were the creatures of Earth. As example, let us consider the one-headed cerberus, which humans call 'a man's best friend – dog.' Or minotaurs without any human traits whatsoever – they call them bulls. When I learned that some eat their meat, I was horrified!\r\n\r\n\r\n\r\nBut the strangest experience was my encounter with the Giant Panda. I prepared for weeks by studying human customs and beliefs. Finally, I stood face to face with the Giant Panda and waited. And waited. I kept waiting… and nothing. The 'Giant Panda' offered me no wisdom, presenting me no riddle of the fleeting nature of the human body. All it did was slowly chew on a bamboo shoot.'\r\n"""
+
+[items.Collectable_Note_Hellraid_11]
+id = -1
+name = "Lord Hector’s Expedition"
+description = """So it has come to this. Only I am left alive. A leader, with no party to lead. A knight fighting for a lost cause. Farewell, o hero’s glory. Farewell, my promised fiefs.\r\n \r\n\r\n For even if by some miracle I return, what shall I tell the Count? That I failed my mission? That the Temple shall forever cast its shadow upon his lands? Nay, one acts not so with Count Begeor. He brooks no excuses. And I, Lord Hector de Beaumont, could never bear such a stain on my honor. Better by far would it have been to die in battle, alongside you, my dear comrades…\r\n \r\n\r\n But wait.\r\n \r\n\r\n This voice. A voice that whispers to me words I cannot comprehend. Who speaks so to me? Be you a demon? Or does my mind slip so soon? Or… does some man wish to help?\r\n \r\n\r\n It must be so. I must have faith I am not alone in this Temple. This voice could be my last hope. Perhaps I can accomplish my task yet. But here, in this room, I hear him no longer. I must press forward.\r\n \r\n\r\n Farewell, my comrades. Forces of evil, behold! Lord Hector lives still!"""
+
+[items.Collectable_Note_Hellraid_12]
+id = -1
+name = "Lord Hector’s Obsession"
+description = """From chamber to chamber I trekked, my mace swinging ferociously, cracking the heads of countless foes. A true chorus of devastation!\r\n \r\n\r\n But as time flowed on, I heard not the voice which whispered to me prior. In despair, I lost all hope to ever hear him again.\r\n \r\n\r\n Yet anon he spoke! Louder than ever! He called my name. My heart pounds. Can it be there someone else survives in this building? Someone powerful enough to use magic in this forsaken place?\r\n \r\n\r\n I still cannot comprehend what he says, his language remains a cipher. Yet it is clear I must press on. I must reach the third floor.\r\n \r\n\r\n I hope he aids me, for I cannot aid myself. No rest comes to me. Each time I close my eyes, I see only them, my fallen party. Their bodies mutilated and deformed, their eyes empty. I must avenge them."""
+
+[items.Collectable_Note_Hellraid_13]
+id = -1
+name = "Lord Hector’s Demise"
+description = """What have I done!\r\n\r\n\r\nThe voice I hoped would guide me through the darkness led me to my doom! His words I cannot decipher, his intentions I cannot fathom.\r\n\r\n\r\nThe closer I wend to the heart of this vile place, the more horrifying the visions become. All whom I fought and killed during my crusaders now reach out to me. Their bodies covered in blood, they scream. “Butcher.” “Murderer.” Their hatred corrupts me.\r\n\r\n\r\nO cursed man, speak to me in clear words! Give me hope or I shall end my suffering at once. I shall not allow this evil to consume my soul. I shall not become one of them!\r\n\r\n\r\nSpeak!"""
